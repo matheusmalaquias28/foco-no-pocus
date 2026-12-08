@@ -6,11 +6,13 @@ import { InterestForm } from "@/components/links/InterestForm";
 import { LinksAgenda } from "@/components/links/LinksAgenda";
 import { ArrowOut, ItemContent, PlusToggle, cardBase, cardGlass, formCard } from "@/components/links/LinkCard";
 import { InstagramIcon, WhatsAppIcon } from "@/components/ui";
+import { openGraph } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Links",
   description: linksPage.bio,
   alternates: { canonical: "/links" },
+  openGraph: openGraph({ path: "/links", title: "Links | Foco no POCUS", description: linksPage.bio }),
 };
 
 export default function LinksPage() {

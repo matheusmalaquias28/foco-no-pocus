@@ -7,6 +7,7 @@ import { CheckIcon, Rich, SectionTitle, XIcon } from "@/components/ui";
 import { BuyBlock, GuaranteeSeal } from "@/components/vsl/BuyBlock";
 import { StickyBuyBar } from "@/components/vsl/StickyBuyBar";
 import { VslPlayer } from "@/components/vsl/VslPlayer";
+import { openGraph } from "@/lib/seo";
 import {
   finalCta,
   forWho,
@@ -22,15 +23,20 @@ import {
   wrongVsRight,
 } from "@/content-vsl";
 
+const description =
+  "Curso online para plantonistas: aprenda POCUS do zero e decida em minutos diante do paciente grave. 10x de R$ 189 sem juros, 7 dias de garantia.";
+
 export const metadata: Metadata = {
   title: { absolute: "Método POCUS Essencial | Curso online de ultrassom à beira do leito" },
-  description:
-    "Curso online para plantonistas: aprenda POCUS do zero e decida em minutos diante do paciente grave. 10x de R$ 189 sem juros, 7 dias de garantia.",
+  description,
   alternates: { canonical: "/vsl" },
-  openGraph: {
+  openGraph: openGraph({
+    path: "/vsl",
     title: "Método POCUS Essencial | Decida em minutos diante do paciente grave",
-    images: [{ url: "/img/vsl/metodo-demonstracao.webp", width: 1600, height: 758 }],
-  },
+    description,
+    // JPG: o WhatsApp nem sempre mostra prévia em WebP
+    images: [{ url: "/img/vsl/og-vsl.jpg", width: 1200, height: 630, alt: "Aula prática do Método POCUS Essencial" }],
+  }),
 };
 
 /* ---------- seções ---------- */

@@ -1,14 +1,18 @@
 import type { Metadata } from "next";
 import { contact, site, whatsapp } from "@/content";
+import { openGraph } from "@/lib/seo";
 import { ContactForm } from "@/components/ContactForm";
 import { FeaturedClassText } from "@/components/Agenda";
 import { InstagramIcon, Rich, WhatsAppIcon } from "@/components/ui";
 
+const description =
+  "Fale com a equipe Foco no POCUS pelo WhatsApp, e-mail ou Instagram. Tire dúvidas sobre o curso de ultrassom à beira do leito no Rio de Janeiro.";
+
 export const metadata: Metadata = {
   title: "Contato",
-  description:
-    "Fale com a equipe Foco no POCUS pelo WhatsApp, e-mail ou Instagram. Tire dúvidas sobre o curso de ultrassom à beira do leito no Rio de Janeiro.",
+  description,
   alternates: { canonical: "/contato" },
+  openGraph: openGraph({ path: "/contato", title: "Contato | Foco no POCUS", description }),
 };
 
 const channels = [

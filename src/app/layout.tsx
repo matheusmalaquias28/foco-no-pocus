@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Outfit, Urbanist } from "next/font/google";
 import { site } from "@/content";
+import { openGraph } from "@/lib/seo";
 import "./globals.css";
 
 const urbanist = Urbanist({ variable: "--font-urbanist", subsets: ["latin"] });
@@ -22,14 +23,11 @@ export const metadata: Metadata = {
     "POCUS multissistêmico",
     "VExUS",
   ],
-  openGraph: {
-    type: "website",
-    locale: "pt_BR",
-    siteName: site.name,
+  openGraph: openGraph({
+    path: "/",
     title: "Foco no POCUS | Domine o Ultrassom à Beira do Leito",
     description: site.description,
-    images: [{ url: "/img/og-equipe.jpg", width: 1200, height: 630, alt: "Equipe Foco no POCUS" }],
-  },
+  }),
   alternates: { canonical: "/" },
 };
 
