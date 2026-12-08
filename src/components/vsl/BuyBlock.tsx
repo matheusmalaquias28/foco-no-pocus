@@ -1,6 +1,6 @@
-import { buyKit, vsl } from "@/content-vsl";
+import { buyKit, vsl, type BuyKitIcon } from "@/content-vsl";
 
-const kitIcons: Record<(typeof buyKit)[number]["icon"], React.ReactNode> = {
+const kitIcons: Record<BuyKitIcon, React.ReactNode> = {
   card: <path d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Zm0 3h18M7 15h4" />,
   shield: <path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Zm-3.5 9 2.5 2.5 4.5-5" />,
   bolt: <path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z" />,
@@ -42,8 +42,8 @@ export function BuyBlock({
       <ul
         className={`mt-4 grid grid-cols-2 gap-x-4 gap-y-2 text-sm sm:flex sm:flex-wrap sm:justify-center sm:gap-x-5 ${muted}`}
       >
-        {buyKit.map((k) => (
-          <li key={k.text} className="flex items-center justify-center gap-1.5">
+        {buyKit.map((k, i) => (
+          <li key={i} className="flex items-center justify-center gap-1.5">
             <svg
               viewBox="0 0 24 24"
               className="size-4 shrink-0 text-brand"

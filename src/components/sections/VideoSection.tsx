@@ -1,6 +1,6 @@
-import { site } from "@/content";
+import { video, youtubeId } from "@/content";
 import { Reveal } from "../Reveal";
-import { Hl, SectionTitle } from "../ui";
+import { Rich, SectionTitle } from "../ui";
 import { LiteYouTube } from "../LiteYouTube";
 
 export function VideoSection() {
@@ -9,12 +9,11 @@ export function VideoSection() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <Reveal>
           <SectionTitle className="text-center">
-            Veja por que este curso é <br className="hidden sm:block" />
-            <Hl>essencial para você!</Hl>
+            <Rich text={video.title} brClassName="hidden sm:block" />
           </SectionTitle>
         </Reveal>
         <Reveal delay={120} className="mx-auto mt-10 max-w-4xl">
-          <LiteYouTube id={site.youtubeId} title="Conheça o curso Foco no POCUS" poster="/img/turma.jpg" />
+          <LiteYouTube id={youtubeId(video.youtubeId)} title="Conheça o curso Foco no POCUS" poster={video.poster} />
         </Reveal>
       </div>
     </section>

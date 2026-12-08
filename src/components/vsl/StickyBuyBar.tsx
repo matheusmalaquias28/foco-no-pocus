@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { vsl } from "@/content-vsl";
+import { stickyBar, vsl } from "@/content-vsl";
 
 /** Barra fixa de compra no celular, aparece depois que a pessoa passa do vídeo. */
 export function StickyBuyBar() {
@@ -34,7 +34,7 @@ export function StickyBuyBar() {
         tabIndex={show ? 0 : -1}
         className="flex items-center justify-between gap-3 rounded-xl bg-brand px-4 py-3 text-white"
       >
-        <span className="font-button text-sm font-medium uppercase tracking-wide">Quero minha vaga</span>
+        <span className="font-button text-sm font-medium uppercase tracking-wide">{stickyBar.label}</span>
         <span className="text-right text-xs leading-tight text-white/85">
           {vsl.price.installments}
           <br />

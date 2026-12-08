@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { site, whatsapp } from "@/content";
+import { contact, site, whatsapp } from "@/content";
 import { ContactForm } from "@/components/ContactForm";
 import { FeaturedClassText } from "@/components/Agenda";
-import { Hl, InstagramIcon, WhatsAppIcon } from "@/components/ui";
+import { InstagramIcon, Rich, WhatsAppIcon } from "@/components/ui";
 
 export const metadata: Metadata = {
   title: "Contato",
@@ -33,7 +33,7 @@ const channels = [
   },
   {
     label: "Instagram",
-    value: "@foconopocus",
+    value: site.instagramHandle,
     href: site.instagram,
     icon: <InstagramIcon />,
     tone: "bg-brand text-white",
@@ -45,12 +45,12 @@ export default function ContatoPage() {
     <div className="bg-grid-lines">
       <section className="mx-auto grid max-w-7xl gap-12 px-5 pb-24 pt-32 sm:px-8 lg:grid-cols-[1fr_1.1fr] lg:gap-20 lg:pt-44">
         <div>
-          <p className="font-button text-sm uppercase tracking-widest text-brand">Contato</p>
+          <p className="font-button text-sm uppercase tracking-widest text-brand">{contact.eyebrow}</p>
           <h1 className="mt-3 font-display text-5xl leading-[1.05] tracking-tight sm:text-6xl">
-            Fale com a <Hl>Foco no POCUS</Hl>
+            <Rich text={contact.title} />
           </h1>
           <p className="mt-6 max-w-md leading-relaxed text-muted">
-            Tire suas dúvidas sobre datas, modalidades de inscrição e valores. Respondemos rapidinho pelo WhatsApp.
+            <Rich text={contact.text} strong="bold" />
           </p>
 
           <ul className="mt-10 space-y-3">

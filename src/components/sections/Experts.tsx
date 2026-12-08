@@ -2,7 +2,7 @@ import Image from "next/image";
 import { experts } from "@/content";
 import { Carousel } from "../Carousel";
 import { Reveal } from "../Reveal";
-import { Hl, SectionTitle } from "../ui";
+import { Rich, SectionTitle } from "../ui";
 
 export function Experts() {
   return (
@@ -10,20 +10,17 @@ export function Experts() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <Reveal className="text-center">
           <SectionTitle>
-            Conheça os especialistas <br />
-            <Hl>que vão te guiar</Hl>
+            <Rich text={experts.title} />
           </SectionTitle>
           <p className="mx-auto mt-6 max-w-2xl leading-relaxed text-muted">
-            A equipe Foco no POCUS é formada por profissionais que dominam o uso do ultrassom à beira do leito e
-            utilizam essa ferramenta <b className="font-semibold text-ink">todos os dias</b>. Com foco em ensino
-            aplicado, eles acreditam que o aprendizado deve ser prático e transformar a teoria em resultados reais.
+            <Rich text={experts.text} strong="bold" />
           </p>
         </Reveal>
 
         <Reveal delay={100} className="mt-14">
           <Carousel label="Especialistas" itemClassName="basis-[80%] sm:basis-[46%] lg:basis-[23.3%]">
-            {experts.map((e) => (
-              <article key={e.name} className="group text-center sm:text-left">
+            {experts.items.map((e, i) => (
+              <article key={i} className="group text-center sm:text-left">
                 <div className="relative mx-auto aspect-square w-full max-w-64 overflow-hidden rounded-full ring-4 ring-surface transition duration-500 group-hover:ring-brand/60 sm:mx-0">
                   <Image
                     src={e.photo}
@@ -35,8 +32,8 @@ export function Experts() {
                 </div>
                 <h3 className="mt-6 font-display text-2xl tracking-tight">{e.name}</h3>
                 <ul className="mt-3 space-y-1.5 text-left text-sm text-ink/70">
-                  {e.main.map((m) => (
-                    <li key={m} className="flex gap-2">
+                  {e.main.map((m, j) => (
+                    <li key={j} className="flex gap-2">
                       <span className="mt-[7px] size-1.5 shrink-0 rounded-full bg-brand" aria-hidden="true" />
                       {m}
                     </li>
@@ -53,8 +50,8 @@ export function Experts() {
                     <span className="hidden group-open/d:inline">Ler menos</span>
                   </summary>
                   <ul className="mt-2 space-y-1.5 text-sm text-ink/70">
-                    {e.more.map((m) => (
-                      <li key={m} className="flex gap-2">
+                    {e.more.map((m, j) => (
+                      <li key={j} className="flex gap-2">
                         <span className="mt-[7px] size-1.5 shrink-0 rounded-full bg-ink/30" aria-hidden="true" />
                         {m}
                       </li>

@@ -1,0 +1,537 @@
+{
+  "site": {
+    "name": "Foco no POCUS",
+    "url": "https://foconopocus.com.br",
+    "description": "Curso presencial de ultrassom à beira do leito (POCUS) e acesso vascular guiado por ultrassom no Rio de Janeiro. Aprenda com quem usa o POCUS todos os dias.",
+    "city": "Botafogo | Rio de Janeiro",
+    "email": "foconopocus@gmail.com",
+    "phoneDisplay": "(22) 99269-1149",
+    "phoneE164": "5522992691149",
+    "instagram": "https://www.instagram.com/foconopocus",
+    "instagramHandle": "@foconopocus",
+    "defaultWhatsappMessage": "Olá! Vim pelo site e gostaria de saber mais sobre o curso Foco no POCUS."
+  },
+  "classes": [
+    {
+      "city": "Bom Jesus",
+      "dateISO": "2026-11-29",
+      "status": "esgotado"
+    },
+    {
+      "city": "Rio de Janeiro",
+      "dateISO": "2026-12-05",
+      "status": "abertas"
+    },
+    {
+      "city": "Bom Jesus",
+      "dateISO": "2027-01-24",
+      "status": "agendado"
+    }
+  ],
+  "nav": [
+    {
+      "href": "/#sobre",
+      "label": "Sobre"
+    },
+    {
+      "href": "/#para-quem",
+      "label": "Para quem é?"
+    },
+    {
+      "href": "/#programa",
+      "label": "Programa"
+    },
+    {
+      "href": "/#beneficios",
+      "label": "Benefícios"
+    },
+    {
+      "href": "/#especialistas",
+      "label": "Especialistas"
+    },
+    {
+      "href": "/#depoimentos",
+      "label": "Depoimentos"
+    },
+    {
+      "href": "/#faq",
+      "label": "Dúvidas"
+    }
+  ],
+  "hero": {
+    "title": "Domine o **Ultrassom à Beira do Leito** e transforme sua prática clínica.",
+    "subtitle": "Faça diagnósticos rápidos e precisos através do POCUS. Aprenda com quem é referência em ultrassonografia à beira do leito e procedimentos guiados.",
+    "primaryButton": {
+      "text": "Faça parte da próxima turma",
+      "link": "whatsapp",
+      "message": "Olá! Quero fazer parte da próxima turma do Foco no POCUS."
+    },
+    "secondaryButton": {
+      "text": "Ver programa do curso",
+      "link": "#programa",
+      "message": ""
+    },
+    "image": "/img/equipe-hero.webp",
+    "imageAlt": "Equipe de instrutores do Foco no POCUS"
+  },
+  "video": {
+    "title": "Veja por que este curso é\n**essencial para você!**",
+    "youtubeId": "",
+    "poster": "/img/turma.jpg"
+  },
+  "pains": {
+    "title": "Chega de **insegurança diante**\n**do paciente grave**",
+    "text": "Você já passou pelo estresse de não conseguir um acesso venoso em um paciente agitado ou de se sentir no escuro diante de um caso crítico no plantão? **Com nosso método, você vai dominar o acesso vascular guiado por ultrassom e saber exatamente o que fazer nas situações mais desafiadoras.**",
+    "items": [
+      "Mais segurança na tomada de decisão",
+      "Menos tentativas e complicações",
+      "Confiança para lidar com pacientes graves"
+    ],
+    "closing": "Pare de fugir dos casos difíceis. Torne-se o profissional que todos querem ao lado no plantão.",
+    "button": {
+      "text": "Faça parte da próxima turma",
+      "link": "whatsapp",
+      "message": "Olá! Quero fazer parte da próxima turma do Foco no POCUS."
+    }
+  },
+  "audience": {
+    "title": "Este curso é ideal\n**para você que é:**",
+    "items": [
+      {
+        "title": "Médico",
+        "subtitle": "Emergencista",
+        "image": "/img/publico-emergencista.webp",
+        "w": 505,
+        "h": 800
+      },
+      {
+        "title": "Médico",
+        "subtitle": "Intensivista",
+        "image": "/img/publico-intensivista.webp",
+        "w": 537,
+        "h": 800
+      },
+      {
+        "title": "Médico",
+        "subtitle": "Generalista",
+        "image": "/img/publico-generalista.webp",
+        "w": 606,
+        "h": 800
+      },
+      {
+        "title": "Residente ou estudante",
+        "subtitle": "de Medicina",
+        "image": "/img/publico-residente.webp",
+        "w": 564,
+        "h": 800
+      }
+    ],
+    "gallery": [
+      {
+        "image": "/img/galeria-1.jpg",
+        "alt": "Aluna praticando ultrassom em modelo durante o curso"
+      },
+      {
+        "image": "/img/galeria-2.jpg",
+        "alt": "Turma do curso de POCUS multissistêmico reunida"
+      },
+      {
+        "image": "/img/galeria-3.jpg",
+        "alt": "Treino de punção guiada por ultrassom"
+      },
+      {
+        "image": "/img/galeria-4.jpg",
+        "alt": "Instrutor orientando aluno na prática de ultrassom"
+      },
+      {
+        "image": "/img/galeria-5.jpg",
+        "alt": "Aparelho de ultrassom em estação prática"
+      }
+    ]
+  },
+  "program": {
+    "title": "Conteúdo **programático do curso:**",
+    "subtitle": "Dois dias de imersão, com teoria objetiva e muita prática à beira do leito.",
+    "days": [
+      {
+        "day": "01",
+        "schedule": "8h às 16h",
+        "image": "/img/programa-dia-01.jpg",
+        "imageAlt": "Instrutor explicando imagem de ultrassom e alunos na aula prática",
+        "topics": [
+          {
+            "title": "Introdução e conceitos básicos do ultrassom",
+            "text": "Entenda os princípios fundamentais da ultrassonografia, configurações do aparelho e técnicas de aquisição de imagem."
+          },
+          {
+            "title": "Avaliação pulmonar e vias aéreas",
+            "text": "Aprenda a identificar achados comuns como pneumotórax, derrame pleural e padrão intersticial, além de manejar vias aéreas com mais segurança."
+          },
+          {
+            "title": "Avaliação cardíaca",
+            "text": "Realize avaliações rápidas da função cardíaca, contratilidade, derrames pericárdicos e perfis de choque."
+          },
+          {
+            "title": "Avaliação da veia cava e protocolo VExUS",
+            "text": "Saiba como estimar volemia e congestão venosa usando a veia cava inferior e o protocolo VExUS de forma prática."
+          },
+          {
+            "title": "Avaliação de TVP e TEP",
+            "text": "Aprenda a identificar sinais de trombose venosa profunda e tromboembolismo pulmonar com rapidez e precisão."
+          }
+        ],
+        "button": {
+          "text": "Garanta sua vaga!",
+          "link": "whatsapp",
+          "message": "Olá! Quero garantir minha vaga no curso (Dia 01)."
+        }
+      },
+      {
+        "day": "02",
+        "schedule": "8h às 12h",
+        "image": "/img/programa-dia-02.jpg",
+        "imageAlt": "Alunos treinando punção guiada por ultrassom em simulador",
+        "topics": [
+          {
+            "title": "Imersão em acesso vascular avançado guiado por ultrassom",
+            "text": "Aprenda a realizar acessos vasculares com maior segurança e precisão, utilizando o ultrassom para guiar punções em veias periféricas e centrais. Identifique estruturas vasculares com clareza, escolha o melhor ponto de punção e reduza complicações, mesmo em pacientes de difícil acesso."
+          }
+        ],
+        "button": {
+          "text": "Garanta sua vaga!",
+          "link": "whatsapp",
+          "message": "Olá! Quero garantir minha vaga no curso (Dia 02)."
+        }
+      }
+    ]
+  },
+  "comparison": {
+    "commonTitle": "Cursos **comuns**",
+    "common": [
+      "Foco na teoria",
+      "Aulas maçantes e desatualizadas",
+      "Profissionais que não dominam o POCUS",
+      "Aceitam maior quantidade de alunos e perdem na qualidade"
+    ],
+    "oursBadge": "Foco no POCUS",
+    "oursTitle": "Cursos **POCUS MULTI**",
+    "ours": [
+      "Conteúdo objetivo e FOCO na prática",
+      "E-book exclusivo",
+      "Mentoria POCUS por 6 meses",
+      "Aulas dinâmicas e intuitivas",
+      "Número limitado de participantes para uma boa proporção aluno-instrutor"
+    ],
+    "button": {
+      "text": "Saiba mais sobre a turma de POCUS no Rio",
+      "link": "whatsapp",
+      "message": "Olá! Quero saber mais sobre a turma de POCUS no Rio."
+    }
+  },
+  "whyUs": {
+    "title": "Por que escolher\n**nosso curso?**",
+    "reasons": [
+      {
+        "icon": "presencial",
+        "text": "Curso presencial prático e teórico"
+      },
+      {
+        "icon": "mentoria",
+        "text": "Mentoria exclusiva pós-curso (6 meses)"
+      },
+      {
+        "icon": "material",
+        "text": "Material exclusivo em formato digital"
+      },
+      {
+        "icon": "equipe",
+        "text": "Equipe de especialistas atuantes"
+      }
+    ],
+    "image": "/img/turma.jpg",
+    "imageAlt": "Turma do curso de POCUS multissistêmico reunida com os instrutores",
+    "button": {
+      "text": "Feche seu curso agora!",
+      "link": "whatsapp",
+      "message": "Olá! Quero fechar minha inscrição no curso Foco no POCUS."
+    }
+  },
+  "testimonials": {
+    "title": "Veja os **depoimentos** dos\nnossos alunos",
+    "items": [
+      {
+        "name": "Larissa Menezes",
+        "role": "Residente de Clínica Médica",
+        "avatar": "/img/depoimento-larissa-menezes.webp",
+        "rating": 5,
+        "text": "Cheguei sem saber nem ajustar o ganho do aparelho e saí avaliando pulmão e coração com segurança. A proporção de alunos por instrutor faz toda a diferença: dá pra treinar de verdade."
+      },
+      {
+        "name": "Rafael Albuquerque",
+        "role": "Médico Emergencista",
+        "avatar": "/img/depoimento-rafael-albuquerque.webp",
+        "rating": 5,
+        "text": "O segundo dia de acesso vascular valeu o curso inteiro. Na semana seguinte puncionei uma jugular guiada em um paciente difícil no plantão, de primeira."
+      },
+      {
+        "name": "Camila Rocha",
+        "role": "Estudante de Medicina, 6º ano",
+        "avatar": "/img/depoimento-camila-rocha.webp",
+        "rating": 5,
+        "text": "Achei que seria muito avançado pra mim, mas a didática é muito clara. O e-book ajuda demais a revisar depois, e o grupo da mentoria responde rápido."
+      },
+      {
+        "name": "Thiago Nogueira",
+        "role": "Médico Intensivista",
+        "avatar": "/img/depoimento-thiago-nogueira.webp",
+        "rating": 5,
+        "text": "Já usava o ultrassom na UTI, mas sem sistematização. O protocolo VExUS e a avaliação da veia cava mudaram minha forma de conduzir a volemia dos pacientes."
+      },
+      {
+        "name": "Juliana Prado",
+        "role": "Médica Generalista",
+        "avatar": "/img/depoimento-juliana-prado.webp",
+        "rating": 5,
+        "text": "Trabalho em pronto atendimento sem radiologista à noite. Hoje consigo descartar derrame pericárdico e pneumotórax à beira do leito e decidir muito mais rápido."
+      },
+      {
+        "name": "Felipe Andrade",
+        "role": "Residente de Anestesiologia",
+        "avatar": "/img/depoimento-felipe-andrade.webp",
+        "rating": 5,
+        "text": "Curso objetivo, sem enrolação e com muita prática. Os instrutores usam POCUS todo dia e isso aparece nas dicas que dão durante as estações."
+      }
+    ]
+  },
+  "highlights": [
+    {
+      "variant": "dark",
+      "title": "Desenvolva **habilidades essenciais** em POCUS",
+      "text": "Domine a ultrassonografia point-of-care (POCUS) e realize avaliações rápidas e assertivas à beira do leito. Aprimore sua capacidade diagnóstica, reduza a dependência de exames complementares e tome decisões clínicas mais seguras e eficazes para seus pacientes.",
+      "image": "/img/destaque-habilidades.webp",
+      "imageAlt": "Instrutor do Foco no POCUS sorrindo, com camisa da marca"
+    },
+    {
+      "variant": "red",
+      "title": "Conteúdo **atualizado** e sistematizado",
+      "text": "Acesse um material completo, baseado em diretrizes atuais e estruturado de forma prática para facilitar seu aprendizado. Aprenda a aplicar protocolos eficazes no dia a dia, aprimorando sua tomada de decisão e garantindo mais segurança e precisão no atendimento aos seus pacientes.",
+      "image": "/img/destaque-conteudo.webp",
+      "imageAlt": "Instrutora do Foco no POCUS sorrindo, com camisa da marca"
+    },
+    {
+      "variant": "navy",
+      "title": "Elimine a **insegurança** nos plantões",
+      "text": "Desenvolva confiança para lidar com emergências e tomadas de decisão sob pressão. Com um aprendizado prático e direcionado, você estará preparado para enfrentar situações críticas no plantão com mais segurança, precisão e autonomia.",
+      "image": "/img/destaque-plantao.webp",
+      "imageAlt": "Instrutor do Foco no POCUS de óculos sorrindo"
+    }
+  ],
+  "experts": {
+    "title": "Conheça os especialistas\n**que vão te guiar**",
+    "text": "A equipe Foco no POCUS é formada por profissionais que dominam o uso do ultrassom à beira do leito e utilizam essa ferramenta **todos os dias**. Com foco em ensino aplicado, eles acreditam que o aprendizado deve ser prático e transformar a teoria em resultados reais.",
+    "items": [
+      {
+        "name": "Vinicius Cicarini",
+        "photo": "/img/equipe-vinicius-cicarini.jpg",
+        "main": [
+          "Nefrologista pela UERJ",
+          "Responsável pelo Serviço de Nefrologia do HSVP em Bom Jesus do Itabapoana"
+        ],
+        "more": [
+          "Clínica Médica HU-UFJF",
+          "Faculdade de Medicina de Petrópolis"
+        ]
+      },
+      {
+        "name": "Guilherme Taffuri",
+        "photo": "/img/equipe-guilherme-taffuri.jpg",
+        "main": [
+          "Nefrologista pela UERJ",
+          "Staff Nefrologia UERJ"
+        ],
+        "more": [
+          "Coordenador do Curso de POCUS da Rede D'Or",
+          "Professor e Coordenador da Residência de Terapia Intensiva da UNIFAA"
+        ]
+      },
+      {
+        "name": "Gabriel Seixas",
+        "photo": "/img/equipe-gabriel-seixas.jpg",
+        "main": [
+          "Nefrologista pela UERJ",
+          "Nefrologista Caxias D'Or"
+        ],
+        "more": [
+          "Staff de Nefrologia UERJ",
+          "Instrutor do Curso de POCUS da Rede D'Or",
+          "Clínica Médica e Médico pela UERJ"
+        ]
+      },
+      {
+        "name": "Ana Paula Basilio",
+        "photo": "/img/equipe-ana-paula-basilio.jpg",
+        "main": [
+          "Nefrologista pela UERJ",
+          "Nefrologista do HSVP"
+        ],
+        "more": [
+          "Clínica Médica pelo Hospital Federal Cardoso Fontes",
+          "Médica pela Faculdade de Medicina de Petrópolis"
+        ]
+      }
+    ]
+  },
+  "offer": {
+    "title": "Vagas limitadas!\n**Garanta a sua agora!**",
+    "items": [
+      "Conteúdo objetivo e FOCO na prática",
+      "E-book exclusivo",
+      "Mentoria POCUS por 6 meses",
+      "Aulas dinâmicas e intuitivas"
+    ],
+    "agendaLabel": "Agenda de turmas",
+    "button": {
+      "text": "Não perca mais tempo!",
+      "link": "whatsapp",
+      "message": "Olá! Quero garantir minha vaga na próxima turma do Foco no POCUS."
+    },
+    "helpText": "Ainda tem dúvidas?\nFale conosco pelo WhatsApp.",
+    "helpButton": {
+      "text": "Fale conosco",
+      "link": "whatsapp",
+      "message": ""
+    }
+  },
+  "faq": {
+    "title": "Perguntas **frequentes**",
+    "items": [
+      {
+        "q": "Qual é a duração do curso?",
+        "intro": "Nosso curso tem duração total de 2 dias:",
+        "list": [
+          "Dia 1, das 8h às 16h: aulas teóricas e práticas de ultrassonografia à beira do leito.",
+          "Dia 2, das 8h às 12h: imersão prática exclusiva em acesso vascular avançado guiado por ultrassom."
+        ],
+        "outro": ""
+      },
+      {
+        "q": "Posso me inscrever apenas em um dos dias?",
+        "intro": "Sim! Oferecemos três modalidades de inscrição:",
+        "list": [
+          "Apenas o 1º dia (módulo geral teórico e prático de POCUS Multissistêmico)",
+          "Apenas o 2º dia (imersão em acesso vascular avançado)",
+          "Pacote dos dois dias com desconto especial"
+        ],
+        "outro": ""
+      },
+      {
+        "q": "O curso é voltado para quais profissionais?",
+        "intro": "O curso é exclusivo para médicos ou estudantes de medicina, principalmente aqueles que atuam em emergência, terapia intensiva, clínica médica, anestesia, nefrologia e outras especialidades que utilizam ultrassonografia à beira do leito.",
+        "list": [],
+        "outro": ""
+      },
+      {
+        "q": "Como são divididos os módulos do curso?",
+        "intro": "",
+        "list": [
+          "1º dia: aulas teóricas e estações práticas de POCUS Multissistêmico, com foco nos principais protocolos e aplicações clínicas.",
+          "2º dia: imersão em acesso venoso central guiado por ultrassom, com aula teórica breve, sessões práticas e dicas para acessos venosos complexos."
+        ],
+        "outro": ""
+      },
+      {
+        "q": "Como é feita a prática de punção no segundo dia?",
+        "intro": "No módulo de acesso vascular avançado, o aluno vai:",
+        "list": [
+          "Aprender a avaliar os principais sítios de punções guiadas por ultrassom em modelos vivos, incluindo veia jugular, braquiocefálica, subclávia, axilar e femoral.",
+          "Treinar a técnica com protótipos realistas desenvolvidos para simulação médica."
+        ],
+        "outro": ""
+      },
+      {
+        "q": "O curso oferece certificado de conclusão?",
+        "intro": "Sim. Todos os alunos que participarem recebem certificado de conclusão ao final do curso.",
+        "list": [],
+        "outro": ""
+      },
+      {
+        "q": "Há limite de vagas?",
+        "intro": "Sim. Limitamos o número de alunos por instrutor para garantir um atendimento individualizado e manter a alta qualidade do ensino prático.",
+        "list": [],
+        "outro": ""
+      },
+      {
+        "q": "O que está incluso na inscrição?",
+        "intro": "",
+        "list": [
+          "Participação nas aulas teóricas e práticas conforme a modalidade escolhida",
+          "Material para anotações durante o curso",
+          "iBook exclusivo com todo o conteúdo teórico do curso, elaborado pela nossa equipe",
+          "Certificado de conclusão",
+          "Acesso à Mentoria de 6 meses com o grupo da sua turma"
+        ],
+        "outro": ""
+      },
+      {
+        "q": "Como funciona a Mentoria pós-curso?",
+        "intro": "Após o curso, o aluno terá acesso a um grupo exclusivo com os colegas e instrutores da turma, por 6 meses, para:",
+        "list": [
+          "Tirar dúvidas",
+          "Discutir casos clínicos reais",
+          "Compartilhar imagens de ultrassom à beira do leito",
+          "Manter o aprendizado ativo e contínuo"
+        ],
+        "outro": ""
+      }
+    ],
+    "footerText": "Não encontrou sua dúvida?",
+    "footerLinkText": "Fale com a gente"
+  },
+  "contact": {
+    "eyebrow": "Contato",
+    "title": "Fale com a **Foco no POCUS**",
+    "text": "Tire suas dúvidas sobre datas, modalidades de inscrição e valores. Respondemos rapidinho pelo WhatsApp."
+  },
+  "footer": {
+    "copyright": "© Foco no POCUS. Todos os direitos reservados."
+  },
+  "links": {
+    "title": "Curso Foco no POCUS",
+    "bio": "Curso teórico e prático de ultrassonografia à beira do leito.",
+    "whatsappMessage": "Olá! Vim pelo Instagram e gostaria de saber mais sobre os cursos do Foco no POCUS.",
+    "items": [
+      {
+        "kind": "agenda",
+        "icon": "calendar",
+        "label": "Agenda de turmas",
+        "detail": "",
+        "href": "",
+        "message": ""
+      },
+      {
+        "kind": "form",
+        "icon": "monitor",
+        "label": "Interesse curso online",
+        "detail": "Lançamento em breve!",
+        "href": "",
+        "message": "Olá! Quero entrar na lista de interesse do CURSO ONLINE do Foco no POCUS."
+      },
+      {
+        "kind": "link",
+        "icon": "globe",
+        "label": "Acesse o nosso site",
+        "detail": "Saiba mais sobre os nossos cursos",
+        "href": "/",
+        "message": ""
+      },
+      {
+        "kind": "link",
+        "icon": "whatsapp",
+        "label": "Fale com um membro da nossa equipe!",
+        "detail": "",
+        "href": "whatsapp",
+        "message": ""
+      }
+    ]
+  }
+}

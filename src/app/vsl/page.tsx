@@ -3,18 +3,17 @@ import Image from "next/image";
 import Link from "next/link";
 import { Reveal } from "@/components/Reveal";
 import { EnergyCredit } from "@/components/EnergyCredit";
-import { CheckIcon, Hl, SectionTitle, XIcon } from "@/components/ui";
+import { CheckIcon, Rich, SectionTitle, XIcon } from "@/components/ui";
 import { BuyBlock, GuaranteeSeal } from "@/components/vsl/BuyBlock";
 import { StickyBuyBar } from "@/components/vsl/StickyBuyBar";
 import { VslPlayer } from "@/components/vsl/VslPlayer";
 import {
-  deliverables,
+  finalCta,
   forWho,
   hero,
-  howItWorks,
-  methodSteps,
+  method,
+  offer,
   pains,
-  proofPlaceholders,
   proofs,
   science,
   team,
@@ -40,7 +39,7 @@ function Hero() {
   return (
     <section className="bg-glow relative overflow-hidden pb-16 text-white sm:pb-20">
       <div className="border-b border-white/10 bg-navy-deep/60 px-4 py-2 text-center text-xs text-white/80 sm:text-sm">
-        <b className="font-semibold text-white">Nova turma do curso online aberta</b> · Acesso imediato após a compra
+        <Rich text={hero.topBar} strong={(t) => <b className="font-semibold text-white">{t}</b>} />
       </div>
 
       <div className="mx-auto max-w-5xl px-5 pt-8 text-center sm:px-8 sm:pt-10">
@@ -59,19 +58,17 @@ function Hero() {
           className="animate-rise mx-auto mt-5 max-w-4xl font-display text-[2.1rem] leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl"
           style={{ animationDelay: "80ms" }}
         >
-          {hero.title[0]}
-          <Hl>{hero.title[1]}</Hl>
-          {hero.title[2]}
+          <Rich text={hero.title} />
         </h1>
         <p
           className="animate-rise mx-auto mt-5 max-w-2xl text-[15px] leading-relaxed text-white/80 sm:text-base"
           style={{ animationDelay: "160ms" }}
         >
-          {hero.subtitle}
+          <Rich text={hero.subtitle} strong={(t) => <b className="font-semibold text-white">{t}</b>} />
         </p>
 
         <div id="vsl-video" className="animate-rise mx-auto mt-9 max-w-4xl" style={{ animationDelay: "240ms" }}>
-          <VslPlayer videoId={vsl.youtubeId} poster="/img/equipe-hero.webp" ctaHref={vsl.checkoutUrl} />
+          <VslPlayer videoId={vsl.youtubeId} poster={hero.poster} ctaHref={vsl.checkoutUrl} />
         </div>
 
         {/* chamada + 3 bullets de curiosidade logo abaixo do vídeo */}
@@ -80,7 +77,7 @@ function Hero() {
           <ol className="mt-4 grid gap-3 sm:grid-cols-3">
             {hero.bullets.map((b, i) => (
               <li
-                key={b}
+                key={i}
                 className="flex gap-3 rounded-xl border border-white/10 bg-white/[0.06] p-4 text-sm leading-snug"
               >
                 <span className="grid size-7 shrink-0 place-items-center rounded-full bg-brand font-button text-xs font-semibold">
@@ -92,7 +89,7 @@ function Hero() {
           </ol>
         </div>
 
-        <BuyBlock className="mt-8" />
+        <BuyBlock className="mt-8" label={hero.buyLabel} />
       </div>
     </section>
   );
@@ -104,16 +101,14 @@ function Proofs() {
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <Reveal className="text-center">
           <SectionTitle>
-            Quem levou o método <Hl>para o plantão</Hl>
+            <Rich text={proofs.title} />
           </SectionTitle>
-          <p className="mx-auto mt-4 max-w-xl text-muted">
-            Mensagens reais de alunos. Ocultamos os nomes, mas mantivemos o contexto de cada um.
-          </p>
+          <p className="mx-auto mt-4 max-w-xl text-muted">{proofs.subtitle}</p>
         </Reveal>
 
         <div className="mt-10 grid gap-5 md:grid-cols-3">
-          {proofs.map((p, i) => (
-            <Reveal key={p.image} delay={i * 90} as="figure" className="flex flex-col rounded-2xl bg-surface p-3">
+          {proofs.items.map((p, i) => (
+            <Reveal key={i} delay={i * 90} as="figure" className="flex flex-col rounded-2xl bg-surface p-3">
               <figcaption className="mb-3 self-start rounded-full bg-navy px-3 py-1 font-button text-xs font-medium uppercase tracking-wide text-white">
                 {p.label}
               </figcaption>
@@ -131,9 +126,9 @@ function Proofs() {
 
         {/* layout pronto para novos depoimentos (conteúdo genérico por enquanto) */}
         <div className="mt-5 grid gap-5 md:grid-cols-3">
-          {proofPlaceholders.map((p, i) => (
+          {proofs.textItems.map((p, i) => (
             <Reveal
-              key={p.label}
+              key={i}
               delay={i * 90}
               as="figure"
               className="rounded-2xl border border-dashed border-black/15 bg-white p-5"
@@ -155,20 +150,19 @@ function Method() {
     <section id="metodo" className="bg-surface py-16 sm:py-24">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <Reveal className="text-center">
-          <p className="font-button text-sm uppercase tracking-widest text-brand">O método</p>
+          <p className="font-button text-sm uppercase tracking-widest text-brand">{method.eyebrow}</p>
           <SectionTitle className="mt-2">
-            Como funciona o <Hl>{vsl.methodName}</Hl>
+            <Rich text={method.title} />
           </SectionTitle>
           <p className="mx-auto mt-4 max-w-2xl text-muted">
-            6 microetapas, na ordem que a sua cabeça entende e que o plantão exige: do primeiro contato com o aparelho à
-            decisão no paciente grave.
+            <Rich text={method.text} strong="bold" />
           </p>
         </Reveal>
 
         <Reveal delay={100} className="mt-10">
           <Image
-            src="/img/vsl/metodo-demonstracao.webp"
-            alt="Instrutora do Foco no POCUS em aula e demonstração real com transdutor e imagem do coração no monitor"
+            src={method.image}
+            alt={method.imageAlt}
             width={1600}
             height={758}
             sizes="(min-width: 1152px) 1088px, 100vw"
@@ -177,10 +171,10 @@ function Method() {
         </Reveal>
 
         <ol className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {methodSteps.map((s, i) => (
+          {method.steps.map((s, i) => (
             <Reveal
               as="li"
-              key={s.title}
+              key={i}
               delay={(i % 3) * 80}
               className={`relative rounded-2xl p-6 ${i === 5 ? "bg-navy text-white" : "bg-white"}`}
             >
@@ -195,7 +189,7 @@ function Method() {
 
         <Reveal className="mt-10 text-center">
           <p className="mx-auto max-w-2xl font-display text-xl leading-snug sm:text-2xl">
-            Se não dá para aplicar no plantão em menos de 24 horas, <Hl>não é POCUS, é teoria.</Hl>
+            <Rich text={method.closing} />
           </p>
         </Reveal>
       </div>
@@ -209,15 +203,13 @@ function Pains() {
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <Reveal className="text-center">
           <SectionTitle>
-            {pains.title[0]}
-            <Hl>{pains.title[1]}</Hl>
-            {pains.title[2]}
+            <Rich text={pains.title} />
           </SectionTitle>
         </Reveal>
         <div className="mt-12 grid gap-4 sm:grid-cols-2">
           {pains.items.map((p, i) => (
             <Reveal
-              key={p.title}
+              key={i}
               delay={(i % 2) * 90}
               className="rounded-2xl border border-white/10 bg-white/[0.05] p-6"
             >
@@ -227,7 +219,7 @@ function Pains() {
           ))}
         </div>
         <Reveal className="mx-auto mt-10 max-w-2xl text-center text-lg leading-relaxed text-white/90">
-          {pains.closing}
+          <Rich text={pains.closing} strong={(t) => <b className="font-semibold text-white">{t}</b>} />
         </Reveal>
       </div>
     </section>
@@ -240,19 +232,17 @@ function WrongVsRight() {
       <div className="mx-auto max-w-5xl px-5 sm:px-8">
         <Reveal className="text-center">
           <SectionTitle>
-            O jeito errado x <Hl>o jeito certo</Hl> de aprender POCUS
+            <Rich text={wrongVsRight.title} />
           </SectionTitle>
-          <p className="mx-auto mt-4 max-w-xl text-muted">
-            O jeito errado forma um colecionador de apostila. O jeito certo forma o médico que decide.
-          </p>
+          <p className="mx-auto mt-4 max-w-xl text-muted">{wrongVsRight.subtitle}</p>
         </Reveal>
 
         <div className="mt-10 overflow-hidden rounded-3xl ring-1 ring-black/5">
           <div className="hidden grid-cols-2 sm:grid">
-            <p className="bg-surface px-6 py-4 font-display text-lg font-semibold text-ink/60">Jeito errado</p>
-            <p className="bg-navy px-6 py-4 font-display text-lg font-semibold text-white">Com o {vsl.methodName}</p>
+            <p className="bg-surface px-6 py-4 font-display text-lg font-semibold text-ink/60">{wrongVsRight.wrongHeader}</p>
+            <p className="bg-navy px-6 py-4 font-display text-lg font-semibold text-white">{wrongVsRight.rightHeader}</p>
           </div>
-          {wrongVsRight.map((r, i) => (
+          {wrongVsRight.items.map((r, i) => (
             <Reveal key={i} delay={i * 60} className="grid border-t border-black/5 sm:grid-cols-2">
               <p className="flex gap-3 bg-surface px-6 py-5 text-[15px] text-ink/60">
                 <XIcon className="mt-0.5 size-5 text-brand" />
@@ -276,11 +266,11 @@ function ForWho() {
       <div className="mx-auto grid max-w-6xl gap-5 px-5 sm:px-8 md:grid-cols-[1.2fr_1fr]">
         <Reveal className="rounded-3xl bg-white p-7 sm:p-10">
           <h2 className="font-display text-3xl tracking-tight sm:text-4xl">
-            Este curso é <Hl>para você</Hl> que é:
+            <Rich text={forWho.yesTitle} />
           </h2>
           <ul className="mt-8 space-y-4">
-            {forWho.yes.map((t) => (
-              <li key={t} className="flex gap-3 text-[15px] text-ink/80">
+            {forWho.yes.map((t, i) => (
+              <li key={i} className="flex gap-3 text-[15px] text-ink/80">
                 <CheckIcon className="mt-0.5 size-5 text-success" />
                 {t}
               </li>
@@ -289,11 +279,11 @@ function ForWho() {
         </Reveal>
         <Reveal delay={100} className="rounded-3xl border border-black/10 p-7 sm:p-10">
           <h2 className="font-display text-3xl tracking-tight text-ink/80 sm:text-4xl">
-            <span className="text-brand">Não</span> é para quem:
+            <Rich text={forWho.noTitle} strong={(t) => <span className="text-brand">{t}</span>} />
           </h2>
           <ul className="mt-8 space-y-4">
-            {forWho.no.map((t) => (
-              <li key={t} className="flex gap-3 text-[15px] text-ink/70">
+            {forWho.no.map((t, i) => (
+              <li key={i} className="flex gap-3 text-[15px] text-ink/70">
                 <XIcon className="mt-0.5 size-5 text-ink/30" />
                 {t}
               </li>
@@ -310,21 +300,21 @@ function Offer() {
     <section id="oferta" className="bg-glow py-16 text-white sm:py-24">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <Reveal className="text-center">
-          <p className="font-button text-sm uppercase tracking-widest text-white/70">Oferta de lançamento</p>
+          <p className="font-button text-sm uppercase tracking-widest text-white/70">{offer.eyebrow}</p>
           <SectionTitle className="mt-2">
-            Tudo o que você recebe ao entrar <Hl>hoje</Hl>
+            <Rich text={offer.title} />
           </SectionTitle>
         </Reveal>
 
         <div className="mt-12 grid items-start gap-6 lg:grid-cols-[1.25fr_1fr]">
           <Reveal className="rounded-3xl border border-white/10 bg-white/[0.06] p-6 sm:p-8">
             <ul className="divide-y divide-white/10">
-              {deliverables.map((d) => (
-                <li key={d.title} className="flex gap-3 py-4 first:pt-0 last:pb-0">
+              {offer.deliverables.map((d, i) => (
+                <li key={i} className="flex gap-3 py-4 first:pt-0 last:pb-0">
                   <CheckIcon className="mt-0.5 size-5 text-success" />
                   <div>
                     <p className="font-semibold">
-                      {"bonus" in d && d.bonus && (
+                      {d.bonus && (
                         <span className="mr-2 rounded bg-brand px-1.5 py-0.5 font-button text-[11px] uppercase tracking-wide">
                           Bônus
                         </span>
@@ -342,7 +332,7 @@ function Offer() {
             delay={120}
             className="rounded-3xl bg-white p-6 text-center text-ink shadow-[0_40px_80px_-30px_rgb(0_0_0/0.6)] sm:p-8 lg:sticky lg:top-8"
           >
-            <p className="font-button text-sm uppercase tracking-widest text-muted">Preço de lançamento</p>
+            <p className="font-button text-sm uppercase tracking-widest text-muted">{offer.priceLabel}</p>
             <p className="mt-4 text-sm text-muted">em até</p>
             <p className="font-display text-5xl font-bold leading-none text-brand sm:text-6xl">
               {vsl.price.installments}
@@ -350,25 +340,24 @@ function Offer() {
             <p className="mt-2 text-sm text-muted">
               {vsl.price.note} · ou {vsl.price.full} à vista
             </p>
-            <BuyBlock tone="light" label="Quero minha vaga" className="mt-7" />
+            <BuyBlock tone="light" label={offer.buyLabel} className="mt-7" />
             <ul className="mt-6 flex flex-wrap justify-center gap-2">
-              {howItWorks.map((h) => (
-                <li key={h} className="rounded-full bg-surface px-3 py-1 text-xs text-ink/70">
+              {offer.howItWorks.map((h, i) => (
+                <li key={i} className="rounded-full bg-surface px-3 py-1 text-xs text-ink/70">
                   {h}
                 </li>
               ))}
             </ul>
-            <p className="mt-5 text-xs text-muted">Compra 100% segura pela Hotmart</p>
+            <p className="mt-5 text-xs text-muted">{offer.secureNote}</p>
           </Reveal>
         </div>
 
         <Reveal className="mx-auto mt-14 flex max-w-3xl flex-col items-center gap-6 rounded-3xl bg-white/[0.06] p-6 text-center ring-1 ring-white/10 sm:flex-row sm:p-8 sm:text-left">
           <GuaranteeSeal className="size-32 shrink-0" />
           <div>
-            <h3 className="font-display text-2xl font-semibold">7 dias de garantia incondicional</h3>
+            <h3 className="font-display text-2xl font-semibold">{offer.guaranteeTitle}</h3>
             <p className="mt-2 text-white/80">
-              Entre, assista às aulas e aplique no plantão. Se não sentir evolução real, peça o reembolso em até 7 dias
-              e receba 100% do valor. Sem burocracia, sem letras miúdas: o risco é todo nosso.
+              <Rich text={offer.guaranteeText} strong={(t) => <b className="font-semibold text-white">{t}</b>} />
             </p>
           </div>
         </Reveal>
@@ -383,12 +372,13 @@ function Team() {
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-2">
         <Reveal>
           <SectionTitle>
-            {team.title[0]}
-            <Hl>{team.title[1]}</Hl>
+            <Rich text={team.title} />
           </SectionTitle>
           <div className="mt-6 space-y-4 leading-relaxed text-muted">
-            {team.paragraphs.map((p) => (
-              <p key={p}>{p}</p>
+            {team.paragraphs.map((p, i) => (
+              <p key={i}>
+                <Rich text={p} strong="bold" />
+              </p>
             ))}
           </div>
           <div className="mt-8 flex items-center gap-4 rounded-2xl bg-surface p-4">
@@ -405,14 +395,13 @@ function Team() {
               </svg>
             </span>
             <p className="text-sm text-ink/80">
-              <b className="font-semibold text-ink">Suporte no WhatsApp:</b> você não fica sozinho. Mande suas dúvidas e
-              imagens do plantão direto para a equipe.
+              <Rich text={team.supportText} strong="bold" />
             </p>
           </div>
         </Reveal>
         <div className="grid grid-cols-2 gap-4">
           {team.members.map((m, i) => (
-            <Reveal key={m.name} delay={i * 80} as="figure" className="text-center">
+            <Reveal key={i} delay={i * 80} as="figure" className="text-center">
               <Image
                 src={m.photo}
                 alt={`Foto de ${m.name}`}
@@ -438,16 +427,16 @@ function Science() {
     <section className="bg-navy-deep py-14 text-white">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <Reveal className="text-center">
-          <p className="font-button text-sm uppercase tracking-widest text-brand">Por que o POCUS</p>
+          <p className="font-button text-sm uppercase tracking-widest text-brand">{science.eyebrow}</p>
           <h2 className="mt-2 font-display text-3xl tracking-tight sm:text-4xl">
-            A ciência já provou. Agora é a sua vez.
+            <Rich text={science.title} />
           </h2>
         </Reveal>
         <ul className="mt-10 grid gap-4 md:grid-cols-3">
-          {science.map((s, i) => (
+          {science.items.map((s, i) => (
             <Reveal
               as="li"
-              key={s}
+              key={i}
               delay={i * 80}
               className="rounded-2xl border border-white/10 p-6 text-[15px] leading-relaxed text-white/85"
             >
@@ -465,12 +454,10 @@ function FinalCta() {
     <section className="bg-glow py-16 text-center text-white sm:py-20">
       <Reveal className="mx-auto max-w-3xl px-5 sm:px-8">
         <SectionTitle>
-          Está pronto para <Hl>decidir com segurança</Hl> no próximo plantão?
+          <Rich text={finalCta.title} />
         </SectionTitle>
-        <p className="mx-auto mt-4 max-w-xl text-white/80">
-          O POCUS salva vidas, e a sua evolução também. Entre na turma e comece hoje.
-        </p>
-        <BuyBlock className="mt-8" label="Quero dominar o POCUS e ter segurança no plantão" />
+        <p className="mx-auto mt-4 max-w-xl text-white/80">{finalCta.text}</p>
+        <BuyBlock className="mt-8" label={finalCta.buyLabel} />
       </Reveal>
     </section>
   );
@@ -482,13 +469,13 @@ function Faq() {
       <div className="mx-auto max-w-3xl px-5 sm:px-8">
         <Reveal>
           <SectionTitle className="text-center">
-            Perguntas <Hl>frequentes</Hl>
+            <Rich text={vslFaq.title} />
           </SectionTitle>
         </Reveal>
         <div className="mt-10 space-y-3">
-          {vslFaq.map((f) => (
+          {vslFaq.items.map((f, i) => (
             <details
-              key={f.q}
+              key={i}
               name="vsl-faq"
               className="group rounded-2xl bg-surface transition-colors open:bg-white open:shadow-[0_0_0_1px_rgb(0_0_0/0.08),0_20px_40px_-28px_rgb(0_0_0/0.4)]"
             >
@@ -506,7 +493,7 @@ function Faq() {
         </div>
         <div className="mt-10 text-center">
           <a href={vsl.checkoutUrl} className="font-semibold text-brand underline-offset-4 hover:underline">
-            Garantir minha vaga com 7 dias de garantia →
+            {vslFaq.linkText}
           </a>
         </div>
       </div>

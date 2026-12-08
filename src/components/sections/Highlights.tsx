@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { highlights } from "@/content";
 import { Reveal } from "../Reveal";
+import { Rich } from "../ui";
 
 const styles = {
   dark: { box: "bg-glow", accent: "text-brand" },
@@ -16,11 +17,11 @@ export function Highlights() {
   return (
     <section aria-label="Diferenciais do curso" className="mx-auto max-w-[1400px] px-3 sm:px-5">
       {highlights.map((h, i) => {
-        const s = styles[h.variant];
+        const s = styles[h.variant] ?? styles.dark;
         const imageRight = i % 2 === 0;
         return (
           <div
-            key={h.variant}
+            key={i}
             className="pb-3 md:sticky md:pb-4"
             style={{ top: `${72 + i * 14}px` }}
           >
@@ -34,9 +35,7 @@ export function Highlights() {
               >
                 <Reveal>
                   <h2 className="font-display text-[2rem] leading-[1.1] tracking-tight sm:text-5xl">
-                    {h.title[0]}
-                    <strong className={`font-bold ${s.accent}`}>{h.title[1]}</strong>
-                    {h.title[2]}
+                    <Rich text={h.title} strong={(t) => <strong className={`font-bold ${s.accent}`}>{t}</strong>} />
                   </h2>
                   <p className="mt-6 max-w-md text-[15px] leading-relaxed text-white/85">{h.text}</p>
                 </Reveal>

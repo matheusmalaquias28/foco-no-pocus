@@ -1,6 +1,6 @@
-import { pains, whatsapp } from "@/content";
+import { buttonHref, pains } from "@/content";
 import { Reveal } from "../Reveal";
-import { ButtonLink, CheckIcon, Hl, SectionTitle } from "../ui";
+import { ButtonLink, CheckIcon, Rich, SectionTitle } from "../ui";
 
 export function Pains() {
   return (
@@ -8,23 +8,17 @@ export function Pains() {
       <div className="mx-auto max-w-5xl px-5 text-center sm:px-8">
         <Reveal>
           <SectionTitle>
-            Chega de <Hl>insegurança diante</Hl>
-            <br className="hidden sm:block" /> <Hl>do paciente grave</Hl>
+            <Rich text={pains.title} brClassName="hidden sm:block" />
           </SectionTitle>
         </Reveal>
         <Reveal delay={100}>
           <p className="mx-auto mt-6 max-w-2xl leading-relaxed text-muted">
-            Você já passou pelo estresse de não conseguir um acesso venoso em um paciente agitado ou de se sentir no
-            escuro diante de um caso crítico no plantão?{" "}
-            <b className="font-semibold text-ink">
-              Com nosso método, você vai dominar o acesso vascular guiado por ultrassom e saber exatamente o que fazer
-              nas situações mais desafiadoras.
-            </b>
+            <Rich text={pains.text} strong="bold" />
           </p>
         </Reveal>
 
         <ul className="mt-12 grid gap-4 text-left sm:grid-cols-3 sm:gap-6">
-          {pains.map((p, i) => (
+          {pains.items.map((p, i) => (
             <Reveal
               as="li"
               key={p}
@@ -39,13 +33,10 @@ export function Pains() {
 
         <Reveal delay={150}>
           <p className="mx-auto mt-10 max-w-md text-sm font-semibold leading-relaxed text-ink/80">
-            Pare de fugir dos casos difíceis. Torne-se o profissional que todos querem ao lado no plantão.
+            <Rich text={pains.closing} strong="bold" />
           </p>
-          <ButtonLink
-            href={whatsapp("Olá! Quero fazer parte da próxima turma do Foco no POCUS.")}
-            className="mt-8 w-full sm:w-auto sm:px-20"
-          >
-            Faça parte da próxima turma
+          <ButtonLink href={buttonHref(pains.button)} className="mt-8 w-full sm:w-auto sm:px-20">
+            {pains.button.text}
           </ButtonLink>
         </Reveal>
       </div>

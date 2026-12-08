@@ -1,9 +1,9 @@
 import Image from "next/image";
-import { reasons, whatsapp } from "@/content";
+import { buttonHref, whyUs, type ReasonIcon } from "@/content";
 import { Reveal } from "../Reveal";
-import { ButtonLink, Hl, SectionTitle } from "../ui";
+import { ButtonLink, Rich, SectionTitle } from "../ui";
 
-const icons: Record<(typeof reasons)[number]["icon"], React.ReactNode> = {
+const icons: Record<ReasonIcon, React.ReactNode> = {
   presencial: (
     <path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6" />
   ),
@@ -45,26 +45,27 @@ function ReasonCard({ icon, text, delay }: { icon: keyof typeof icons; text: str
 }
 
 export function WhyUs() {
-  const [a, b, c, d] = reasons;
+  const reasons = whyUs.reasons;
+  const half = Math.ceil(reasons.length / 2);
   return (
     <section className="bg-glow py-20 text-white lg:py-28">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <Reveal>
           <SectionTitle className="text-center">
-            Por que escolher <br />
-            <Hl>nosso curso?</Hl>
+            <Rich text={whyUs.title} />
           </SectionTitle>
         </Reveal>
 
         <div className="mt-16 grid items-center gap-x-8 gap-y-10 lg:grid-cols-[1fr_minmax(0,22rem)_1fr]">
           <ul className="grid gap-10 sm:grid-cols-2 lg:grid-cols-1">
-            <ReasonCard icon={a.icon} text={a.text} delay={0} />
-            <ReasonCard icon={b.icon} text={b.text} delay={100} />
+            {reasons.slice(0, half).map((r, i) => (
+              <ReasonCard key={i} icon={r.icon} text={r.text} delay={i * 100} />
+            ))}
           </ul>
           <Reveal delay={150} className="order-first lg:order-none">
             <Image
-              src="/img/turma.jpg"
-              alt="Turma do curso de POCUS multissistêmico reunida com os instrutores"
+              src={whyUs.image}
+              alt={whyUs.imageAlt}
               width={386}
               height={386}
               sizes="(min-width: 1024px) 352px, 90vw"
@@ -72,14 +73,15 @@ export function WhyUs() {
             />
           </Reveal>
           <ul className="grid gap-10 sm:grid-cols-2 lg:grid-cols-1">
-            <ReasonCard icon={c.icon} text={c.text} delay={200} />
-            <ReasonCard icon={d.icon} text={d.text} delay={300} />
+            {reasons.slice(half).map((r, i) => (
+              <ReasonCard key={i} icon={r.icon} text={r.text} delay={(half + i) * 100} />
+            ))}
           </ul>
         </div>
 
         <Reveal className="mt-14 text-center">
-          <ButtonLink href={whatsapp("Olá! Quero fechar minha inscrição no curso Foco no POCUS.")} className="w-full sm:w-auto sm:px-16">
-            Feche seu curso agora!
+          <ButtonLink href={buttonHref(whyUs.button)} className="w-full sm:w-auto sm:px-16">
+            {whyUs.button.text}
           </ButtonLink>
         </Reveal>
       </div>

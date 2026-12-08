@@ -66,26 +66,29 @@ export default function LinksPage() {
         </div>
 
         <ul className="animate-rise mt-9 w-full space-y-3" style={{ animationDelay: "260ms" }}>
-          {linksPage.items.map((item) => {
-            if (item.kind === "agenda") return <LinksAgenda key="agenda" />;
+          {linksPage.items.map((item, i) => {
+            if (item.kind === "agenda") return <LinksAgenda key={i} />;
 
             if (item.kind === "form") {
               return (
-                <li key={item.label}>
+                <li key={i}>
                   <details className={formCard}>
                     <summary className={`${cardBase} cursor-pointer hover:bg-white/[0.06]`}>
                       <ItemContent icon={item.icon} label={item.label} detail={item.detail} />
                       <PlusToggle />
                     </summary>
-                    <InterestForm message={item.message} />
+                    <InterestForm message={item.message || linksPage.whatsappMessage} />
                   </details>
                 </li>
               );
             }
 
-            const detail = "detail" in item ? item.detail : undefined;
-            // "whatsapp" = WhatsApp da equipe com a mensagem padrão da /links
-            const href = item.href === "whatsapp" ? whatsapp(linksPage.whatsappMessage) : item.href;
+            const detail = item.detail || undefined;
+            // "whatsapp" = WhatsApp da equipe (com a mensagem do item ou a padrão da /links)
+            const href =
+              !item.href.trim() || item.href.trim().toLowerCase() === "whatsapp"
+                ? whatsapp(item.message || linksPage.whatsappMessage)
+                : item.href.trim();
             const content = (
               <>
                 <ItemContent icon={item.icon} label={item.label} detail={detail} />
@@ -93,7 +96,7 @@ export default function LinksPage() {
               </>
             );
             return (
-              <li key={item.label}>
+              <li key={i}>
                 {href.startsWith("http") ? (
                   <a href={href} target="_blank" rel="noopener noreferrer" className={`${cardBase} ${cardGlass}`}>
                     {content}

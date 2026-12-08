@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { nav, site, whatsapp } from "@/content";
+import { footer, nav, site, whatsapp } from "@/content";
 import { InstagramIcon, WhatsAppIcon } from "./ui";
 import { AgendaFooterList } from "./Agenda";
 import { EnergyCredit } from "./EnergyCredit";
@@ -66,7 +66,7 @@ export function Footer() {
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-7xl flex-col gap-4 px-5 py-6 text-xs text-white/50 sm:px-8 md:flex-row md:items-center md:justify-between">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-6">
-            <p>© Foco no POCUS. Todos os direitos reservados.</p>
+            <p>{footer.copyright}</p>
             <EnergyCredit />
           </div>
           <nav aria-label="Rodapé" className="flex flex-wrap gap-x-5 gap-y-2">

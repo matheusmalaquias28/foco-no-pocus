@@ -1,7 +1,7 @@
 import Image from "next/image";
-import { program, whatsapp } from "@/content";
+import { buttonHref, program } from "@/content";
 import { Reveal } from "../Reveal";
-import { ButtonLink, CheckIcon, Hl, SectionTitle } from "../ui";
+import { ButtonLink, CheckIcon, Hl, Rich, SectionTitle } from "../ui";
 
 export function Program() {
   return (
@@ -9,16 +9,16 @@ export function Program() {
       <div className="bg-glow -mt-28 pb-20 pt-40 text-white sm:-mt-32 sm:pb-24 sm:pt-48">
         <Reveal className="mx-auto max-w-7xl px-5 text-center sm:px-8">
           <SectionTitle>
-            Conteúdo <Hl>programático do curso:</Hl>
+            <Rich text={program.title} />
           </SectionTitle>
           <p className="mx-auto mt-4 max-w-xl text-white/70">
-            Dois dias de imersão, com teoria objetiva e muita prática à beira do leito.
+            {program.subtitle}
           </p>
         </Reveal>
       </div>
 
       <div className="mx-auto max-w-7xl space-y-20 px-5 py-20 sm:px-8 lg:space-y-28 lg:py-28">
-        {program.map((day, idx) => {
+        {program.days.map((day, idx) => {
           const reversed = idx % 2 === 1;
           return (
             <article
@@ -35,8 +35,8 @@ export function Program() {
                 </div>
 
                 <ul className="mt-8 space-y-6">
-                  {day.topics.map((t) => (
-                    <li key={t.title} className="flex gap-3">
+                  {day.topics.map((t, i) => (
+                    <li key={i} className="flex gap-3">
                       <CheckIcon className="mt-0.5 size-5 text-success" />
                       <div>
                         <h4 className="font-semibold text-ink">{t.title}</h4>
@@ -46,11 +46,8 @@ export function Program() {
                   ))}
                 </ul>
 
-                <ButtonLink
-                  href={whatsapp(`Olá! Quero garantir minha vaga no curso (Dia ${day.day}).`)}
-                  className="mt-10 w-full sm:w-auto sm:px-14"
-                >
-                  Garanta sua vaga!
+                <ButtonLink href={buttonHref(day.button)} className="mt-10 w-full sm:w-auto sm:px-14">
+                  {day.button.text}
                 </ButtonLink>
               </Reveal>
 

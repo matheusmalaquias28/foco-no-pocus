@@ -12,7 +12,7 @@ import { Experts } from "@/components/sections/Experts";
 import { Offer } from "@/components/sections/Offer";
 import { Faq } from "@/components/sections/Faq";
 
-const faqText = (f: (typeof faq)[number]) => [f.intro, ...(f.list ?? []), f.outro].filter(Boolean).join(" ");
+const faqText = (f: (typeof faq.items)[number]) => [f.intro, ...(f.list ?? []), f.outro].filter(Boolean).join(" ");
 
 const jsonLd = [
   {
@@ -36,7 +36,7 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: faq.map((f) => ({
+    mainEntity: faq.items.map((f) => ({
       "@type": "Question",
       name: f.q,
       acceptedAnswer: { "@type": "Answer", text: faqText(f) },

@@ -1,4 +1,4 @@
-import type { ComponentProps, ReactNode } from "react";
+import { Fragment, type ComponentProps, type ReactNode } from "react";
 
 type ButtonVariant = "brand" | "ink" | "whatsapp" | "outline-light";
 
@@ -44,6 +44,51 @@ export function SectionTitle({
 
 export function Hl({ children, className = "" }: { children: ReactNode; className?: string }) {
   return <strong className={`font-bold text-brand ${className}`}>{children}</strong>;
+}
+
+/**
+ * Texto editável no painel: **assim** vira destaque e Enter vira quebra de linha.
+ * `strong` define como o destaque aparece (padrão: vermelho em negrito, como nos títulos).
+ */
+export function Rich({
+  text,
+  strong = "hl",
+  brClassName,
+}: {
+  text: string;
+  strong?: "hl" | "bold" | ((children: ReactNode) => ReactNode);
+  brClassName?: string;
+}) {
+  const parts = text.split(/(\*\*[\s\S]+?\*\*|\n)/g);
+  return (
+    <>
+      {parts.map((part, i) => {
+        if (part === "\n") return <br key={i} className={brClassName} />;
+        if (part.startsWith("**") && part.endsWith("**") && part.length > 4) {
+          const inner = part.slice(2, -2);
+          if (typeof strong === "function") return <Fragment key={i}>{strong(inner)}</Fragment>;
+          return strong === "bold" ? (
+            <b key={i} className="font-semibold text-ink">
+              {inner}
+            </b>
+          ) : (
+            <Hl key={i}>{inner}</Hl>
+          );
+        }
+        return <Fragment key={i}>{part}</Fragment>;
+      })}
+    </>
+  );
+}
+
+/** Texto sem a marcação de destaque (para atributos, SEO etc.). */
+export function plain(text: string) {
+  return text.replace(/\*\*/g, "").replace(/\n/g, " ");
+}
+
+/** Abre em nova aba links externos (http...) e o WhatsApp. */
+export function externalProps(href: string) {
+  return href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {};
 }
 
 export function CheckIcon({ className = "size-5" }: { className?: string }) {

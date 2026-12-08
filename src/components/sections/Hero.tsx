@@ -1,7 +1,7 @@
 import Image from "next/image";
-import { whatsapp } from "@/content";
+import { buttonHref, hero } from "@/content";
 import { FeaturedClassText } from "../Agenda";
-import { ButtonLink, Hl } from "../ui";
+import { ButtonLink, Rich } from "../ui";
 
 export function Hero() {
   return (
@@ -27,7 +27,7 @@ export function Hero() {
             className="animate-rise mt-6 font-display text-[2.6rem] leading-[1.05] tracking-tight text-ink sm:text-6xl lg:text-[4.25rem]"
             style={{ animationDelay: "200ms" }}
           >
-            Domine o <Hl>Ultrassom à Beira do Leito</Hl> e transforme sua prática clínica.
+            <Rich text={hero.title} />
           </h1>
 
           {/* Pílulas com fotos do curso, como no site original */}
@@ -52,22 +52,18 @@ export function Hero() {
             className="animate-rise mx-auto mt-6 max-w-xl text-[15px] leading-relaxed text-muted sm:text-base"
             style={{ animationDelay: "320ms" }}
           >
-            Faça diagnósticos rápidos e precisos através do POCUS. Aprenda com quem é referência em ultrassonografia à
-            beira do leito e procedimentos guiados.
+            <Rich text={hero.subtitle} strong="bold" />
           </p>
 
           <div
             className="animate-rise mt-9 flex flex-col justify-center gap-3 sm:flex-row sm:gap-4"
             style={{ animationDelay: "420ms" }}
           >
-            <ButtonLink
-              href={whatsapp("Olá! Quero fazer parte da próxima turma do Foco no POCUS.")}
-              className="sm:px-14"
-            >
-              Faça parte da próxima turma
+            <ButtonLink href={buttonHref(hero.primaryButton)} className="sm:px-14">
+              {hero.primaryButton.text}
             </ButtonLink>
-            <ButtonLink href="#programa" variant="ink" className="sm:px-14">
-              Ver programa do curso
+            <ButtonLink href={buttonHref(hero.secondaryButton)} variant="ink" className="sm:px-14">
+              {hero.secondaryButton.text}
             </ButtonLink>
           </div>
         </div>
@@ -78,8 +74,8 @@ export function Hero() {
         >
           {/* Foto com fundo transparente acima do quadro: as cabeças "saem" do card */}
           <Image
-            src="/img/equipe-hero.webp"
-            alt="Equipe de instrutores do Foco no POCUS"
+            src={hero.image}
+            alt={hero.imageAlt}
             width={1774}
             height={887}
             priority

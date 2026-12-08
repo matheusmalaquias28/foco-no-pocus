@@ -2,7 +2,7 @@ import Image from "next/image";
 import { testimonials } from "@/content";
 import { Carousel } from "../Carousel";
 import { Reveal } from "../Reveal";
-import { Hl, SectionTitle } from "../ui";
+import { Rich, SectionTitle } from "../ui";
 
 function Stars({ value }: { value: number }) {
   return (
@@ -28,15 +28,14 @@ export function Testimonials() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <Reveal>
           <SectionTitle className="text-center">
-            Veja os <Hl>depoimentos</Hl> dos
-            <br /> nossos alunos
+            <Rich text={testimonials.title} />
           </SectionTitle>
         </Reveal>
 
         <Reveal delay={100} className="mt-12">
           <Carousel label="Depoimentos de alunos" itemClassName="basis-[85%] sm:basis-[46%] lg:basis-[23.5%]">
-            {testimonials.map((t) => (
-              <figure key={t.name} className="flex h-full flex-col rounded-2xl bg-navy p-6 text-white">
+            {testimonials.items.map((t, i) => (
+              <figure key={i} className="flex h-full flex-col rounded-2xl bg-navy p-6 text-white">
                 <figcaption className="flex items-center gap-3">
                   <Image
                     src={t.avatar}
