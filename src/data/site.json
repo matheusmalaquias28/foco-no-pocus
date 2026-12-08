@@ -257,51 +257,77 @@
     }
   },
   "testimonials": {
-    "title": "Veja os **depoimentos** dos\nnossos alunos",
+    "title": "O que os nossos alunos dizem sobre a experiência de aprender POCUS com a **nossa metodologia**",
+    "subtitle": "Relatos reais de quem participou da nossa imersão presencial e vivenciou um treinamento que une teoria, prática e raciocínio clínico.",
+    "videoFormat": "vertical",
     "items": [
       {
-        "name": "Larissa Menezes",
-        "role": "Residente de Clínica Médica",
-        "avatar": "/img/depoimento-larissa-menezes.webp",
-        "rating": 5,
-        "text": "Cheguei sem saber nem ajustar o ganho do aparelho e saí avaliando pulmão e coração com segurança. A proporção de alunos por instrutor faz toda a diferença: dá pra treinar de verdade."
+        "video": "https://youtube.com/shorts/YMRr1KHWqcw",
+        "quote": "Super valeu a pena o investimento, valeu a viagem.",
+        "name": "Breno Garcia",
+        "role": "Médico plantonista · Aluno do curso presencial Foco no POCUS"
       },
       {
-        "name": "Rafael Albuquerque",
-        "role": "Médico Emergencista",
-        "avatar": "/img/depoimento-rafael-albuquerque.webp",
-        "rating": 5,
-        "text": "O segundo dia de acesso vascular valeu o curso inteiro. Na semana seguinte puncionei uma jugular guiada em um paciente difícil no plantão, de primeira."
+        "video": "https://youtube.com/shorts/-6TUcchjzT8",
+        "quote": "Os professores são maravilhosos, têm uma didática muito boa e uma paciência incrível com a gente.",
+        "name": "Matheus Sanjuan",
+        "role": "Médico plantonista · Aluno do curso presencial Foco no POCUS"
       },
       {
-        "name": "Camila Rocha",
-        "role": "Estudante de Medicina, 6º ano",
-        "avatar": "/img/depoimento-camila-rocha.webp",
-        "rating": 5,
-        "text": "Achei que seria muito avançado pra mim, mas a didática é muito clara. O e-book ajuda demais a revisar depois, e o grupo da mentoria responde rápido."
+        "video": "",
+        "quote": "",
+        "name": "",
+        "role": ""
       },
       {
-        "name": "Thiago Nogueira",
-        "role": "Médico Intensivista",
-        "avatar": "/img/depoimento-thiago-nogueira.webp",
-        "rating": 5,
-        "text": "Já usava o ultrassom na UTI, mas sem sistematização. O protocolo VExUS e a avaliação da veia cava mudaram minha forma de conduzir a volemia dos pacientes."
+        "video": "",
+        "quote": "",
+        "name": "",
+        "role": ""
       },
       {
-        "name": "Juliana Prado",
-        "role": "Médica Generalista",
-        "avatar": "/img/depoimento-juliana-prado.webp",
-        "rating": 5,
-        "text": "Trabalho em pronto atendimento sem radiologista à noite. Hoje consigo descartar derrame pericárdico e pneumotórax à beira do leito e decidir muito mais rápido."
+        "video": "",
+        "quote": "",
+        "name": "",
+        "role": ""
       },
       {
-        "name": "Felipe Andrade",
-        "role": "Residente de Anestesiologia",
-        "avatar": "/img/depoimento-felipe-andrade.webp",
-        "rating": 5,
-        "text": "Curso objetivo, sem enrolação e com muita prática. Os instrutores usam POCUS todo dia e isso aparece nas dicas que dão durante as estações."
+        "video": "",
+        "quote": "",
+        "name": "",
+        "role": ""
+      },
+      {
+        "video": "",
+        "quote": "",
+        "name": "",
+        "role": ""
       }
     ]
+  },
+  "results": {
+    "title": "Um aprendizado que vai **além da sala de aula**",
+    "subtitle": "Conheça histórias reais de médicos que levaram nossa metodologia para a prática clínica e passaram a utilizar o POCUS na avaliação dos seus pacientes.",
+    "videoFormat": "vertical",
+    "items": [
+      {
+        "video": "https://youtu.be/qCJsEv6OJBU",
+        "quote": "Só com o ultrassom à beira-leito, a gente já conseguiu definir qual era a melhor conduta para poder salvar a vida daquela paciente.",
+        "name": "Dr. Humberto Reis",
+        "role": "Médico intensivista titulado pela AMIB"
+      },
+      {
+        "video": "https://youtube.com/shorts/oq_hen0vKkc",
+        "quote": "Depois de fazer o curso de POCUS, a minha avaliação clínica mudou.",
+        "name": "Dra. Gisele Figueiredo",
+        "role": "Médica recém-formada com atuação em UTI"
+      }
+    ],
+    "button": {
+      "text": "Quero participar da próxima turma",
+      "link": "whatsapp",
+      "message": "Olá! Quero participar da próxima turma do Foco no POCUS."
+    }
   },
   "highlights": [
     {
@@ -399,6 +425,23 @@
     "helpButton": {
       "text": "Fale conosco",
       "link": "whatsapp",
+      "message": ""
+    }
+  },
+  "onlineCourse": {
+    "title": "Uma metodologia que já transformou a forma como médicos aprendem POCUS. **Agora, também online.**",
+    "paragraphs": [
+      "A metodologia de ensino do Foco no POCUS, desenvolvida e aplicada em nossos treinamentos presenciais, agora está disponível em uma formação online.",
+      "Aulas organizadas por temas e protocolos, demonstrações de exames, interpretação de imagens e discussão de situações clínicas, para que você possa estudar no seu ritmo e desenvolver o conhecimento necessário para começar a incorporar o POCUS à sua prática médica.",
+      "Uma nova possibilidade de aprender com a equipe do Foco no POCUS, **independentemente de onde você esteja.**"
+    ],
+    "image": "/img/vsl/metodo-o-que-voce-recebe.webp",
+    "imageAlt": "Área de membros do Método POCUS Essencial e o que você recebe: aulas teóricas, aulas práticas com pacientes reais, protocolos, estudos de caso, treinamento guiado, desafio de 21 dias, certificação e bônus",
+    "w": 2000,
+    "h": 989,
+    "button": {
+      "text": "Conheça nossa formação online",
+      "link": "/vsl",
       "message": ""
     }
   },

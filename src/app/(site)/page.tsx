@@ -7,6 +7,8 @@ import { Program } from "@/components/sections/Program";
 import { Comparison } from "@/components/sections/Comparison";
 import { WhyUs } from "@/components/sections/WhyUs";
 import { Testimonials } from "@/components/sections/Testimonials";
+import { Results } from "@/components/sections/Results";
+import { OnlineCourse } from "@/components/sections/OnlineCourse";
 import { Highlights } from "@/components/sections/Highlights";
 import { Experts } from "@/components/sections/Experts";
 import { Offer } from "@/components/sections/Offer";
@@ -59,9 +61,11 @@ export default function Home() {
       <Comparison />
       <WhyUs />
       <Testimonials />
+      <Results />
       <Highlights />
       <Experts />
       <Offer />
+      <OnlineCourse />
       <Faq />
     </>
   );

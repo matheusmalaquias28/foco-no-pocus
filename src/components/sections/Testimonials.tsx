@@ -1,62 +1,43 @@
-import Image from "next/image";
-import { testimonials } from "@/content";
-import { Carousel } from "../Carousel";
+import { filledTestimonials, testimonials } from "@/content";
 import { Reveal } from "../Reveal";
 import { Rich, SectionTitle } from "../ui";
+import { VideoTestimonialCard } from "../VideoTestimonial";
 
-function Stars({ value }: { value: number }) {
-  return (
-    <div className="flex gap-0.5 text-[#FFCC0A]" role="img" aria-label={`${value} de 5 estrelas`}>
-      {Array.from({ length: 5 }, (_, i) => (
-        <svg
-          key={i}
-          viewBox="0 0 20 20"
-          className={`size-4 ${i < value ? "" : "opacity-25"}`}
-          fill="currentColor"
-          aria-hidden="true"
-        >
-          <path d="m10 1.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9L10 1.5Z" />
-        </svg>
-      ))}
-    </div>
-  );
-}
-
+/** Depoimentos em vídeo dos alunos do presencial. Espaços vazios no painel não aparecem no site. */
 export function Testimonials() {
+  const items = filledTestimonials(testimonials.items);
+  const vertical = testimonials.videoFormat === "vertical";
+  if (!items.length) return null;
+
+  const width = vertical
+    ? "w-[86%] sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1.334rem)]"
+    : "w-[90%] sm:w-[calc(50%-0.75rem)]";
+
   return (
     <section id="depoimentos" className="overflow-hidden py-20 lg:py-28">
-      <div className="mx-auto max-w-7xl px-5 sm:px-8">
-        <Reveal>
-          <SectionTitle className="text-center">
+      <div className="mx-auto max-w-6xl px-5 sm:px-8">
+        <Reveal className="text-center">
+          <SectionTitle className="mx-auto max-w-4xl">
             <Rich text={testimonials.title} />
           </SectionTitle>
+          {testimonials.subtitle && (
+            <p className="mx-auto mt-5 max-w-2xl leading-relaxed text-muted">
+              <Rich text={testimonials.subtitle} strong="bold" />
+            </p>
+          )}
         </Reveal>
 
-        <Reveal delay={100} className="mt-12">
-          <Carousel label="Depoimentos de alunos" itemClassName="basis-[85%] sm:basis-[46%] lg:basis-[23.5%]">
-            {testimonials.items.map((t, i) => (
-              <figure key={i} className="flex h-full flex-col rounded-2xl bg-navy p-6 text-white">
-                <figcaption className="flex items-center gap-3">
-                  <Image
-                    src={t.avatar}
-                    alt={`Foto de ${t.name}`}
-                    width={192}
-                    height={192}
-                    className="size-12 rounded-full object-cover ring-2 ring-white/15"
-                  />
-                  <div className="min-w-0">
-                    <p className="font-display font-semibold leading-tight">{t.name}</p>
-                    <p className="text-xs text-white/60">{t.role}</p>
-                  </div>
-                </figcaption>
-                <div className="mt-4">
-                  <Stars value={t.rating} />
-                </div>
-                <blockquote className="mt-5 text-sm leading-relaxed text-white/85">{t.text}</blockquote>
-              </figure>
-            ))}
-          </Carousel>
-        </Reveal>
+        {/* celular: desliza para o lado; tablet/desktop: grade centralizada */}
+        <ul
+          aria-label="Depoimentos de alunos"
+          className="-mx-5 mt-12 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-4 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:justify-center sm:gap-6 lg:gap-8 sm:overflow-visible sm:px-0 sm:pb-0"
+        >
+          {items.map((t, i) => (
+            <Reveal as="li" key={i} delay={Math.min(i, 3) * 90} className={`shrink-0 snap-center ${width}`}>
+              <VideoTestimonialCard item={t} vertical={vertical} />
+            </Reveal>
+          ))}
+        </ul>
       </div>
     </section>
   );

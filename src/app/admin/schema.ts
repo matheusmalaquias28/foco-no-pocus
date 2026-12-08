@@ -47,10 +47,26 @@ export const sectionGroups: { title: string; sections: SectionDef[] }[] = [
         view: "/#beneficios",
         icons: { presencial: "Prédio", mentoria: "Pessoas", material: "Livro", equipe: "Troféu" },
       },
-      { id: "testimonials", file: "site", key: "testimonials", label: "Depoimentos", view: "/#depoimentos" },
+      {
+        id: "testimonials",
+        file: "site",
+        key: "testimonials",
+        label: "Depoimentos (vídeos)",
+        view: "/#depoimentos",
+        note: "Depoimentos vazios não aparecem no site: preencha um espaço livre ou use “+ Adicionar”. Os vídeos precisam estar no YouTube (pode ser não listado).",
+      },
+      {
+        id: "results",
+        file: "site",
+        key: "results",
+        label: "Resultados após o curso",
+        view: "/#resultados",
+        note: "Vídeo é opcional: sem link, o card mostra só a frase.",
+      },
       { id: "highlights", file: "site", key: "highlights", label: "Blocos de destaque", view: "/" },
       { id: "experts", file: "site", key: "experts", label: "Especialistas", view: "/#especialistas" },
       { id: "offer", file: "site", key: "offer", label: "Inscrição (vagas limitadas)", view: "/#inscricao" },
+      { id: "onlineCourse", file: "site", key: "onlineCourse", label: "Curso online (chamada)", view: "/#curso-online" },
       { id: "faq", file: "site", key: "faq", label: "Perguntas frequentes", view: "/#faq" },
       { id: "contact", file: "site", key: "contact", label: "Página de contato", view: "/contato" },
     ],
@@ -106,6 +122,9 @@ export const LABELS: Record<string, string> = {
   highlights: "Blocos",
   buyKit: "Itens",
   name: "Nome",
+  quote: "Frase do depoimento",
+  video: "Vídeo (link do YouTube)",
+  videoFormat: "Formato dos vídeos",
   url: "Endereço do site",
   description: "Descrição (Google)",
   city: "Cidade / endereço",
@@ -209,6 +228,8 @@ export const HELP: Record<string, string> = {
   phoneE164: "Ex.: 5522992691149. É o número que recebe as mensagens de todos os botões.",
   youtubeId: "Cole o link do YouTube ou só o código. Em branco = “vídeo em breve”.",
   checkoutUrl: "Todos os botões de compra da página levam para este link.",
+  video: "Cole o link do vídeo no YouTube (vale Shorts e vídeo não listado). Em branco = sem vídeo.",
+  videoFormat: "Em pé = gravado no celular (9:16). Deitado = formato tradicional (16:9).",
 };
 
 /** Campos de imagem (mostram miniatura + botão de enviar). */
@@ -235,12 +256,14 @@ export const LONG_KEYS = new Set([
   "topBar",
   "defaultWhatsappMessage",
   "whatsappMessage",
+  "quote",
 ]);
 
 export const SELECT_OPTIONS: Record<string, Record<string, string>> = {
   status: { abertas: "Inscrições abertas", agendado: "Inscrições em breve", esgotado: "Vagas esgotadas" },
   variant: { dark: "Escuro", red: "Vermelho", navy: "Azul" },
   kind: { link: "Link", form: "Formulário (WhatsApp)", agenda: "Agenda (automática)" },
+  videoFormat: { vertical: "Em pé (celular)", horizontal: "Deitado (16:9)" },
   rating: { "5": "★★★★★", "4": "★★★★", "3": "★★★", "2": "★★", "1": "★" },
 };
 

@@ -86,7 +86,7 @@ export function ObjectFields({
 
 function Group({ label, boxed, children }: { label: string; boxed?: boolean; children: React.ReactNode }) {
   return (
-    <fieldset className={boxed ? "rounded-xl border border-black/10 bg-black/[0.015] p-4" : ""}>
+    <fieldset className={`min-w-0 ${boxed ? "rounded-xl border border-black/10 bg-black/[0.015] p-4" : ""}`}>
       <legend className="mb-2 px-0.5 text-sm font-semibold text-ink">{label}</legend>
       {children}
     </fieldset>
@@ -194,7 +194,7 @@ function Primitive({
 function itemTitle(item: Json, i: number) {
   if (typeof item === "string") return item;
   if (isObj(item)) {
-    for (const key of ["title", "name", "q", "label", "city", "text", "wrong", "day", "alt"]) {
+    for (const key of ["title", "name", "q", "label", "city", "quote", "text", "wrong", "day", "alt"]) {
       const v = item[key];
       if (typeof v === "string" && v.trim()) {
         const t = v.replace(/\*\*/g, "");
@@ -204,7 +204,7 @@ function itemTitle(item: Json, i: number) {
       }
     }
   }
-  return `Item ${i + 1}`;
+  return isObj(item) && "quote" in item ? `Espaço livre ${i + 1}` : `Item ${i + 1}`;
 }
 
 /** Item vazio no formato do modelo (mantém imagens, ícones e opções para não quebrar o site). */

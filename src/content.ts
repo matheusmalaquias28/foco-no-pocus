@@ -17,8 +17,14 @@ export type ReasonIcon = "presencial" | "mentoria" | "material" | "equipe";
 export type HighlightVariant = "dark" | "red" | "navy";
 export type LinkItemKind = "agenda" | "form" | "link";
 export type LinkItemIcon = "calendar" | "monitor" | "globe" | "list" | "whatsapp";
+export type VideoFormat = "vertical" | "horizontal";
+export type VideoTestimonial = { video: string; quote: string; name: string; role: string };
 
-type SiteContent = Omit<typeof raw, "classes" | "whyUs" | "highlights" | "links" | "faq"> & {
+type VideoTestimonials<T> = Omit<T, "videoFormat" | "items"> & { videoFormat: VideoFormat; items: VideoTestimonial[] };
+
+type SiteContent = Omit<typeof raw, "classes" | "whyUs" | "highlights" | "links" | "faq" | "testimonials" | "results"> & {
+  testimonials: VideoTestimonials<typeof raw.testimonials>;
+  results: VideoTestimonials<typeof raw.results>;
   classes: CourseClass[];
   whyUs: Omit<typeof raw.whyUs, "reasons"> & { reasons: { icon: ReasonIcon; text: string }[] };
   highlights: (Omit<(typeof raw.highlights)[number], "variant"> & { variant: HighlightVariant })[];
@@ -49,9 +55,11 @@ export const {
   comparison,
   whyUs,
   testimonials,
+  results,
   highlights,
   experts,
   offer,
+  onlineCourse,
   faq,
   contact,
   footer,
@@ -104,6 +112,11 @@ export function youtubeId(input: string) {
   const v = input.trim();
   const m = v.match(/(?:youtu\.be\/|v=|\/embed\/|\/shorts\/|\/live\/)([\w-]{11})/);
   return m ? m[1] : v;
+}
+
+/** Depoimento só aparece no site se tiver vídeo, frase ou nome (os espaços vazios ficam reservados no painel). */
+export function filledTestimonials(items: VideoTestimonial[]) {
+  return items.filter((t) => t.video.trim() || t.quote.trim() || t.name.trim());
 }
 
 /** Endereço final de um botão editável. */
