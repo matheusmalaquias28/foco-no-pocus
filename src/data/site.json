@@ -192,24 +192,23 @@
     ]
   },
   "comparison": {
-    "commonTitle": "Cursos **comuns**",
+    "commonTitle": "**Como costuma ser**",
     "common": [
       "Foco na teoria",
-      "Aulas maçantes e desatualizadas",
-      "Profissionais que não dominam o POCUS",
-      "Aceitam maior quantidade de alunos e perdem na qualidade"
+      "Turmas grandes, com pouco tempo de transdutor por aluno",
+      "A técnica ensinada separada da decisão clínica",
+      "Depois do curso, as dúvidas ficam sem resposta"
     ],
     "oursBadge": "Foco no POCUS",
-    "oursTitle": "Cursos **POCUS MULTI**",
+    "oursTitle": "Curso ** POCUS Multissistêmico**",
     "ours": [
-      "Conteúdo objetivo e FOCO na prática",
-      "E-book exclusivo",
-      "Mentoria POCUS por 6 meses",
-      "Aulas dinâmicas e intuitivas",
+      "Conteúdo objetivo e FOCO na prática. No dia cada teoria vira prática em seguida",
+      "Número limitado de alunos por instrutor",
+      "Cada imagem é relacionada à conduta que ela muda",
       "Número limitado de participantes para uma boa proporção aluno-instrutor"
     ],
     "button": {
-      "text": "Saiba mais sobre a turma de POCUS no Rio",
+      "text": "QUERO ME INSCREVER ",
       "link": "whatsapp",
       "message": "Olá! Quero saber mais sobre a turma de POCUS no Rio."
     }
