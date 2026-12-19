@@ -214,23 +214,27 @@
     }
   },
   "whyUs": {
-    "title": "Por que escolher\n**nosso curso?**",
+    "title": "**Mais de 30 turmas** já passaram por este dia\n",
     "reasons": [
       {
+        "icon": "material",
+        "text": "**Aula on-line ** antes do curso"
+      },
+      {
         "icon": "presencial",
-        "text": "Curso presencial prático e teórico"
+        "text": "**Um dia presencial**, das 8h30 às 17h, com prática em modelos vivos e protótipos"
       },
       {
         "icon": "mentoria",
-        "text": "Mentoria exclusiva pós-curso (6 meses)"
+        "text": "**Mentoria em grupo por 3 meses**, para tirar dúvidas, discutir casos e enviar as suas imagens"
       },
       {
         "icon": "material",
-        "text": "Material exclusivo em formato digital"
+        "text": "**E-book** exclusivo"
       },
       {
         "icon": "equipe",
-        "text": "Equipe de especialistas atuantes"
+        "text": "**Certificado**, enviado on-line"
       }
     ],
     "image": "/img/turma.jpg",
