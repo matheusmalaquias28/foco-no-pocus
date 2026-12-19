@@ -150,7 +150,7 @@
     "days": [
       {
         "day": "01",
-        "schedule": "8h às 16h",
+        "schedule": "8h às 17h",
         "image": "/img/programa-dia-01.jpg",
         "imageAlt": "Instrutor explicando imagem de ultrassom e alunos na aula prática",
         "topics": [
@@ -172,15 +172,15 @@
           },
           {
             "title": "Avaliação de TVP e TEP",
-            "text": "Aprenda a identificar sinais de **trombose venosa profunda e tromboembolismo pulmonar** com rapidez e precisão."
+            "text": "Aprenda a identificar sinais de trombose venosa profunda e tromboembolismo pulmonar com rapidez e precisão."
           },
           {
             "title": "Acesso vascular avançado guiado por ultrassom",
-            "text": "Além dos sítios habituais, como as veias jugulares e femorais, você aprende a identificar com clareza as veias subclávias, axilares e braquiocefálicas e o ângulo venoso. Com o ultrassom, **você escolhe o melhor ponto de punção, acompanha a agulha na tela e reduz o risco de complicações, inclusive no acesso difícil.**"
+            "text": "Além dos sítios habituais, como as veias jugulares e femorais, você aprende a identificar com clareza as veias subclávias, axilares e braquiocefálicas e o ângulo venoso. Com o ultrassom, você escolhe o melhor ponto de punção, acompanha a agulha na tela e reduz o risco de complicações, inclusive no acesso difícil."
           },
           {
             "title": "POCUS na emergência",
-            "text": "No **trauma**, o FAST mostra se há líquido livre no abdome e no pericárdio. No **choque e na dispneia**, uma sequência de exame somada à história leva à hipótese mais provável. Na **parada cardiorrespiratória**, o ultrassom ajuda a procurar causas reversíveis sem atrasar as compressões."
+            "text": "No trauma, o FAST mostra se há líquido livre no abdome e no pericárdio. No choque e na dispneia, uma sequência de exame somada à história leva à hipótese mais provável. Na parada cardiorrespiratória, o ultrassom ajuda a procurar causas reversíveis sem atrasar as compressões."
           }
         ],
         "button": {
