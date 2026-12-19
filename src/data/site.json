@@ -145,8 +145,8 @@
     ]
   },
   "program": {
-    "title": "Conteúdo **programático do curso:**",
-    "subtitle": "Dois dias de imersão, com teoria objetiva e muita prática à beira do leito.",
+    "title": "Um dia em que cada teoria vira prática em seguida",
+    "subtitle": "Nessa imersão, você assiste à explicação de um tema e logo depois pega o transdutor para procurar o que acabou de ver.",
     "days": [
       {
         "day": "01",
@@ -155,47 +155,38 @@
         "imageAlt": "Instrutor explicando imagem de ultrassom e alunos na aula prática",
         "topics": [
           {
-            "title": "Introdução e conceitos básicos do ultrassom",
-            "text": "Entenda os princípios fundamentais da ultrassonografia, configurações do aparelho e técnicas de aquisição de imagem."
+            "title": "Antes do curso, você recebe on-line:Introdução e conceitos básicos do ultrassom",
+            "text": "Entenda os princípios fundamentais da ultrassonografia, configurações do aparelho e técnicas de aquisição de imagem. Você chega no dia já com essa base."
           },
           {
             "title": "Avaliação pulmonar e vias aéreas",
-            "text": "Aprenda a identificar achados comuns como pneumotórax, derrame pleural e padrão intersticial, além de manejar vias aéreas com mais segurança."
+            "text": "Aprenda a identificar achados como pneumotórax, derrame pleural e padrão intersticial, além de manejar vias aéreas com mais segurança."
           },
           {
             "title": "Avaliação cardíaca",
-            "text": "Realize avaliações rápidas da função cardíaca, contratilidade, derrames pericárdicos e perfis de choque."
+            "text": "Realize avaliações da função cardíaca, contratilidade, derrames pericárdicos e perfis de choque."
           },
           {
             "title": "Avaliação da veia cava e protocolo VExUS",
-            "text": "Saiba como estimar volemia e congestão venosa usando a veia cava inferior e o protocolo VExUS de forma prática."
+            "text": "Saiba como estimar volemia e congestão venosa usando a veia cava inferior de forma prática e o protocolo VExUS "
           },
           {
             "title": "Avaliação de TVP e TEP",
-            "text": "Aprenda a identificar sinais de trombose venosa profunda e tromboembolismo pulmonar com rapidez e precisão."
-          }
-        ],
-        "button": {
-          "text": "Garanta sua vaga!",
-          "link": "whatsapp",
-          "message": "Olá! Quero garantir minha vaga no curso (Dia 01)."
-        }
-      },
-      {
-        "day": "02",
-        "schedule": "8h às 12h",
-        "image": "/img/programa-dia-02.jpg",
-        "imageAlt": "Alunos treinando punção guiada por ultrassom em simulador",
-        "topics": [
+            "text": "Aprenda a identificar sinais de **trombose venosa profunda e tromboembolismo pulmonar** com rapidez e precisão."
+          },
           {
-            "title": "Imersão em acesso vascular avançado guiado por ultrassom",
-            "text": "Aprenda a realizar acessos vasculares com maior segurança e precisão, utilizando o ultrassom para guiar punções em veias periféricas e centrais. Identifique estruturas vasculares com clareza, escolha o melhor ponto de punção e reduza complicações, mesmo em pacientes de difícil acesso."
+            "title": "Acesso vascular avançado guiado por ultrassom",
+            "text": "Além dos sítios habituais, como as veias jugulares e femorais, você aprende a identificar com clareza as veias subclávias, axilares e braquiocefálicas e o ângulo venoso. Com o ultrassom, **você escolhe o melhor ponto de punção, acompanha a agulha na tela e reduz o risco de complicações, inclusive no acesso difícil.**"
+          },
+          {
+            "title": "POCUS na emergência",
+            "text": "No **trauma**, o FAST mostra se há líquido livre no abdome e no pericárdio. No **choque e na dispneia**, uma sequência de exame somada à história leva à hipótese mais provável. Na **parada cardiorrespiratória**, o ultrassom ajuda a procurar causas reversíveis sem atrasar as compressões."
           }
         ],
         "button": {
-          "text": "Garanta sua vaga!",
+          "text": "QUERO ME INSCREVER",
           "link": "whatsapp",
-          "message": "Olá! Quero garantir minha vaga no curso (Dia 02)."
+          "message": "Olá! Quero garantir minha vaga no curso de POCUS"
         }
       }
     ]
