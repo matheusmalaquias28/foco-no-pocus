@@ -93,29 +93,36 @@
     "title": "Este curso é ideal\n**para você que é:**",
     "items": [
       {
-        "title": "Médico",
-        "subtitle": "Emergencista",
-        "image": "/img/publico-emergencista.webp",
-        "w": 505,
-        "h": 800
-      },
-      {
-        "title": "Médico",
-        "subtitle": "Intensivista",
-        "image": "/img/publico-intensivista.webp",
-        "w": 537,
-        "h": 800
-      },
-      {
-        "title": "Médico",
-        "subtitle": "Generalista",
+        "title": "**Intensivista e plantonista de UTI**,",
+        "subtitle": "que avalia os parâmetros hemodinâmicos do paciente grave e crítico à beira do leito, como volume, congestão e resposta ao tratamento",
         "image": "/img/publico-generalista.webp",
         "w": 606,
         "h": 800
       },
       {
-        "title": "Residente ou estudante",
-        "subtitle": "de Medicina",
+        "title": "**Emergencista e plantonista**, ",
+        "subtitle": "que quer aplicar o ultrassom nos protocolos de emergência, como trauma, choque e parada cardiorrespiratória, em que a avaliação à beira do leito ajuda a salvar vidas, e fazer procedimentos com mais segurança",
+        "image": "/img/publico-generalista.webp",
+        "w": 606,
+        "h": 800
+      },
+      {
+        "title": "**Estudante de Medicina a partir do 9º período**,",
+        "subtitle": "que quer chegar ao internato e à residência já sabendo usar o ultrassom",
+        "image": "/img/publico-emergencista.webp",
+        "w": 505,
+        "h": 800
+      },
+      {
+        "title": "**Residente**, ",
+        "subtitle": "que quer treinar com um instrutor ao lado antes do próximo rodízio",
+        "image": "/img/publico-intensivista.webp",
+        "w": 537,
+        "h": 800
+      },
+      {
+        "title": "**Médico de consultório**:",
+        "subtitle": "pediatra, pneumologista, clínico, cardiologista ou de outra especialidade que quer oferecer a avaliação com ultrassom aos seus pacientes",
         "image": "/img/publico-residente.webp",
         "w": 564,
         "h": 800
