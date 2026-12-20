@@ -431,8 +431,7 @@
   "onlineCourse": {
     "title": "Uma metodologia que já transformou a forma como médicos aprendem POCUS. **Agora, também online.**",
     "paragraphs": [
-      "A metodologia de ensino do Foco no POCUS, desenvolvida e aplicada em nossos treinamentos presenciais, agora está disponível em uma formação online.",
-      "Aulas organizadas por temas e protocolos, demonstrações de exames, interpretação de imagens e discussão de situações clínicas, para que você possa estudar no seu ritmo e desenvolver o conhecimento necessário para começar a incorporar o POCUS à sua prática médica.",
+      "Não consegue vir a Bom Jesus ou ao Rio?",
       "Uma nova possibilidade de aprender com a equipe do Foco no POCUS, **independentemente de onde você esteja.**"
     ],
     "image": "/img/vsl/metodo-o-que-voce-recebe.webp",
@@ -440,7 +439,7 @@
     "w": 2000,
     "h": 989,
     "button": {
-      "text": "Conheça nossa formação online",
+      "text": "CONHECER A FORMAÇÃO ON-LINE",
       "link": "/vsl",
       "message": ""
     }
