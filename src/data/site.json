@@ -408,7 +408,7 @@
     ]
   },
   "offer": {
-    "title": "Vagas limitadas!\n**Garanta a sua agora!**",
+    "title": "**Próximas turmas**",
     "items": [
       "Conteúdo objetivo e FOCO na prática",
       "E-book exclusivo",
@@ -421,11 +421,11 @@
       "link": "whatsapp",
       "message": "Olá! Quero garantir minha vaga na próxima turma do Foco no POCUS."
     },
-    "helpText": "Ainda tem dúvidas?\nFale conosco pelo WhatsApp.",
+    "helpText": "Ainda tem dúvidas?\nFale com a nossa equipe pelo WhatsApp.",
     "helpButton": {
       "text": "Fale conosco",
       "link": "whatsapp",
-      "message": ""
+      "message": "Tenho dúvidas sobre o curso de POCUS e gostaria e mais informações"
     }
   },
   "onlineCourse": {
