@@ -449,26 +449,13 @@
     "items": [
       {
         "q": "Qual é a duração do curso?",
-        "intro": "Nosso curso tem duração total de 2 dias:",
-        "list": [
-          "Dia 1, das 8h às 16h: aulas teóricas e práticas de ultrassonografia à beira do leito.",
-          "Dia 2, das 8h às 12h: imersão prática exclusiva em acesso vascular avançado guiado por ultrassom."
-        ],
+        "intro": "Nosso curso tem duração de um dia, das 8h30 às 17h. Antes do curso, você recebe a aula online introdutória, para chegar com a base pronta.",
+        "list": [],
         "outro": ""
       },
       {
-        "q": "Posso me inscrever apenas em um dos dias?",
-        "intro": "Sim! Oferecemos três modalidades de inscrição:",
-        "list": [
-          "Apenas o 1º dia (módulo geral teórico e prático de POCUS Multissistêmico)",
-          "Apenas o 2º dia (imersão em acesso vascular avançado)",
-          "Pacote dos dois dias com desconto especial"
-        ],
-        "outro": ""
-      },
-      {
-        "q": "O curso é voltado para quais profissionais?",
-        "intro": "O curso é exclusivo para médicos ou estudantes de medicina, principalmente aqueles que atuam em emergência, terapia intensiva, clínica médica, anestesia, nefrologia e outras especialidades que utilizam ultrassonografia à beira do leito.",
+        "q": "Quem pode fazer?",
+        "intro": "O curso é exclusivo para médicos, de qualquer especialidade, ou estudantes de medicina",
         "list": [],
         "outro": ""
       },
@@ -476,13 +463,13 @@
         "q": "Como são divididos os módulos do curso?",
         "intro": "",
         "list": [
-          "1º dia: aulas teóricas e estações práticas de POCUS Multissistêmico, com foco nos principais protocolos e aplicações clínicas.",
-          "2º dia: imersão em acesso venoso central guiado por ultrassom, com aula teórica breve, sessões práticas e dicas para acessos venosos complexos."
+          "Aulas teóricas alternadas com estações práticas de POCUS Multissistêmico, com foco nos principais protocolos e aplicações clínicas.",
+          ""
         ],
         "outro": ""
       },
       {
-        "q": "Como é feita a prática de punção no segundo dia?",
+        "q": "Como é feita a prática de punção?",
         "intro": "No módulo de acesso vascular avançado, o aluno vai:",
         "list": [
           "Aprender a avaliar os principais sítios de punções guiadas por ultrassom em modelos vivos, incluindo veia jugular, braquiocefálica, subclávia, axilar e femoral.",
@@ -492,12 +479,12 @@
       },
       {
         "q": "O curso oferece certificado de conclusão?",
-        "intro": "Sim. Todos os alunos que participarem recebem certificado de conclusão ao final do curso.",
+        "intro": "Sim. Todos os alunos que participarem recebem certificado de conclusão. O certificado é enviado online depois do curso.",
         "list": [],
         "outro": ""
       },
       {
-        "q": "Há limite de vagas?",
+        "q": "Há limite de vagas? ",
         "intro": "Sim. Limitamos o número de alunos por instrutor para garantir um atendimento individualizado e manter a alta qualidade do ensino prático.",
         "list": [],
         "outro": ""
@@ -508,21 +495,33 @@
         "list": [
           "Participação nas aulas teóricas e práticas conforme a modalidade escolhida",
           "Material para anotações durante o curso",
-          "iBook exclusivo com todo o conteúdo teórico do curso, elaborado pela nossa equipe",
+          "Ebook exclusivo com todo o conteúdo teórico do curso, elaborado pela nossa equipe",
           "Certificado de conclusão",
-          "Acesso à Mentoria de 6 meses com o grupo da sua turma"
+          "Acesso à Mentoria de 3 meses com o grupo da sua turma"
         ],
         "outro": ""
       },
       {
         "q": "Como funciona a Mentoria pós-curso?",
-        "intro": "Após o curso, o aluno terá acesso a um grupo exclusivo com os colegas e instrutores da turma, por 6 meses, para:",
+        "intro": "Após o curso, o aluno terá acesso a um grupo exclusivo com os colegas e instrutores da turma, por 3 meses, para:",
         "list": [
           "Tirar dúvidas",
           "Discutir casos clínicos reais",
           "Compartilhar imagens de ultrassom à beira do leito",
           "Manter o aprendizado ativo e contínuo"
         ],
+        "outro": ""
+      },
+      {
+        "q": "Posso me inscrever em só uma parte do dia? Em um módulo específico?",
+        "intro": "Não. A inscrição é para o dia completo, porque teoria e prática se alternam do começo ao fim.",
+        "list": [],
+        "outro": ""
+      },
+      {
+        "q": "Preciso ter experiência com ultrassom?",
+        "intro": "Não. O curso começa pelos princípios básicos e contempla níveis básico e intermediário. Quem já usa o ultrassom no estágio ou na residência também aproveita: organiza o que já fazia e aprende a ligar cada imagem a uma conduta.",
+        "list": [],
         "outro": ""
       }
     ],
