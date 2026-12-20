@@ -246,8 +246,8 @@
     }
   },
   "testimonials": {
-    "title": "O que os nossos alunos dizem sobre a experiência de aprender POCUS com a **nossa metodologia**",
-    "subtitle": "Relatos reais de quem participou da nossa imersão presencial e vivenciou um treinamento que une teoria, prática e raciocínio clínico.",
+    "title": "Como é aprender POCUS com a **nossa metodologia**",
+    "subtitle": "Relatos reais de quem participou da imersão presencial e vivenciou um treinamento que une teoria, prática e raciocínio clínico.",
     "videoFormat": "vertical",
     "items": [
       {
@@ -265,20 +265,20 @@
       {
         "video": "https://youtube.com/shorts/sPBOKZNLlA8",
         "quote": "Não é apenas teoria, a aplicação prática do curso faz total diferença!",
-        "name": "Dr. Igor Rangel",
+        "name": "Igor Rangel",
         "role": "Médico Intensivista · Aluno do curso presencial Foco no POCUS"
       },
       {
-        "video": "",
-        "quote": "",
-        "name": "",
-        "role": ""
+        "video": "https://youtu.be/xqDhdMaOdHU?si=SzHz_1SXys4ASSRq",
+        "quote": "\"Eles juntarem o conteúdo do ultrassom com casos clínicos acabou facilitando bastante o aprendizado.\"",
+        "name": "Luiza Maia",
+        "role": "Médica plantonista"
       },
       {
-        "video": "",
-        "quote": "",
-        "name": "",
-        "role": ""
+        "video": "https://youtu.be/RUzreFfWdCE?si=ctdCSkrxHyCb5Zay",
+        "quote": "\"Na parte prática, ele vai praticamente pegando na sua mão, explicando passo a passo e tirando todas as dúvidas que rolam ali no dia a dia.\"",
+        "name": "Ana Luiza de Araújo",
+        "role": "Médica residente "
       },
       {
         "video": "",
