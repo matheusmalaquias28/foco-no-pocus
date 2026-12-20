@@ -342,15 +342,15 @@
     }
   ],
   "experts": {
-    "title": "Conheça os especialistas\n**que vão te guiar**",
-    "text": "A equipe Foco no POCUS é formada por profissionais que dominam o uso do ultrassom à beira do leito e utilizam essa ferramenta **todos os dias**. Com foco em ensino aplicado, eles acreditam que o aprendizado deve ser prático e transformar a teoria em resultados reais.",
+    "title": "Quatro nefrologistas que usam o ultrassom à beira do leito todos os dias",
+    "text": "A equipe Foco no POCUS é formada por profissionais que dominam o uso do ultrassom à beira do leito e utilizam essa ferramenta **todos os dias**. Formados em Nefrologia pela UERJ, os quatro instrutores atendem em hospital e somam mais de 20 anos de ensino. Com foco em ensino aplicado, eles acreditam que o aprendizado deve ser prático e transformar a teoria em resultados reais.",
     "items": [
       {
         "name": "Vinicius Cicarini",
         "photo": "/img/equipe-vinicius-cicarini.jpg",
         "main": [
           "Nefrologista pela UERJ",
-          "Responsável pelo Serviço de Nefrologia do HSVP em Bom Jesus do Itabapoana"
+          "Nefrologista no HSVP em Bom Jesus do Itabapoana"
         ],
         "more": [
           "Clínica Médica HU-UFJF",
@@ -362,7 +362,7 @@
         "photo": "/img/equipe-guilherme-taffuri.jpg",
         "main": [
           "Nefrologista pela UERJ",
-          "Staff Nefrologia UERJ"
+          "Médico Intensivista"
         ],
         "more": [
           "Coordenador do Curso de POCUS da Rede D'Or",
@@ -374,7 +374,7 @@
         "photo": "/img/equipe-gabriel-seixas.jpg",
         "main": [
           "Nefrologista pela UERJ",
-          "Nefrologista Caxias D'Or"
+          "Nefrologista no Hospital Federal de Bonsucesso e Caxias D'Or"
         ],
         "more": [
           "Staff de Nefrologia UERJ",
@@ -387,7 +387,7 @@
         "photo": "/img/equipe-ana-paula-basilio.jpg",
         "main": [
           "Nefrologista pela UERJ",
-          "Nefrologista do HSVP"
+          "Nefrologista no HSVP em Bom Jesus do Itabapoana"
         ],
         "more": [
           "Clínica Médica pelo Hospital Federal Cardoso Fontes",
