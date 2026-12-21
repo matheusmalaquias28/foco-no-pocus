@@ -49,6 +49,8 @@ export function VideoTestimonialCard({
           id={id}
           vertical={vertical}
           title={title}
+          cover={item.cover}
+          label={item.name}
           className={`rounded-2xl ${sideBySide && vertical ? "mx-auto w-full max-w-[22rem]" : "w-full"} ${
             sideBySide && flip ? "md:order-last" : ""
           }`}
@@ -64,7 +66,7 @@ export function VideoTestimonialCard({
             <span aria-hidden="true" className={`mb-1 block font-display leading-none text-brand ${lg ? "text-7xl" : "text-5xl"}`}>
               “
             </span>
-            {item.quote}
+            {item.quote.trim().replace(/^["“]\s*/, "").replace(/\s*["”]$/, "")}
           </blockquote>
         )}
         {(item.name || item.role) && (

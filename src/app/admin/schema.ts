@@ -22,8 +22,8 @@ export const sectionGroups: { title: string; sections: SectionDef[] }[] = [
         file: "site",
         key: "classes",
         label: "Agenda de turmas",
-        view: "/#inscricao",
-        note: "Turmas com data passada somem sozinhas do site. Aparecem no topo, na seção de inscrição, no rodapé e na /links.",
+        view: "/#turmas",
+        note: "Para trocar as turmas do mês, mude só aqui: cidade, data, horário e local atualizam o topo, os cartões de “Próximas turmas”, as opções do formulário de inscrição, o rodapé e a /links. Turmas com data passada somem sozinhas.",
       },
       { id: "site", file: "site", key: "site", label: "Contato e informações", view: "/contato" },
       { id: "nav", file: "site", key: "nav", label: "Menu do topo", view: "/" },
@@ -34,16 +34,22 @@ export const sectionGroups: { title: string; sections: SectionDef[] }[] = [
     title: "Site principal",
     sections: [
       { id: "hero", file: "site", key: "hero", label: "Topo (primeira dobra)", view: "/" },
-      { id: "video", file: "site", key: "video", label: "Vídeo", view: "/#sobre" },
+      {
+        id: "video",
+        file: "site",
+        key: "video",
+        label: "Vídeo",
+        view: "/#sobre",
+        note: "O vídeo só aparece no site quando tiver link. A capa é a imagem que aparece antes do play (a miniatura do YouTube não é usada).",
+      },
       { id: "pains", file: "site", key: "pains", label: "Chega de insegurança", view: "/" },
-      { id: "audience", file: "site", key: "audience", label: "Para quem é + galeria", view: "/#para-quem" },
-      { id: "program", file: "site", key: "program", label: "Programa do curso", view: "/#programa" },
+      { id: "program", file: "site", key: "program", label: "Programa do curso (o dia)", view: "/#programa" },
       { id: "comparison", file: "site", key: "comparison", label: "Comparação", view: "/#beneficios" },
       {
         id: "whyUs",
         file: "site",
         key: "whyUs",
-        label: "Por que escolher",
+        label: "O que está incluso",
         view: "/#beneficios",
         icons: { presencial: "Prédio", mentoria: "Pessoas", material: "Livro", equipe: "Troféu" },
       },
@@ -53,7 +59,15 @@ export const sectionGroups: { title: string; sections: SectionDef[] }[] = [
         key: "testimonials",
         label: "Depoimentos (vídeos)",
         view: "/#depoimentos",
-        note: "Depoimentos vazios não aparecem no site: preencha um espaço livre ou use “+ Adicionar”. Os vídeos precisam estar no YouTube (pode ser não listado).",
+        note: "Depoimentos vazios não aparecem no site: preencha um espaço livre ou use “+ Adicionar”. Os vídeos precisam estar no YouTube (pode ser não listado). A miniatura do YouTube não aparece: sem capa, o vídeo mostra uma capa com as cores da marca e o nome da pessoa.",
+      },
+      {
+        id: "proof",
+        file: "site",
+        key: "proof",
+        label: "Pesquisa de satisfação + fotos das turmas",
+        view: "/#pesquisa",
+        note: "Envie os prints dos gráficos e dos comentários da pesquisa. Itens sem imagem não aparecem. Nas fotos das turmas, escreva a legenda com cidade, mês e ano (ex.: Rio de Janeiro · dezembro de 2026).",
       },
       {
         id: "results",
@@ -65,7 +79,30 @@ export const sectionGroups: { title: string; sections: SectionDef[] }[] = [
       },
       { id: "highlights", file: "site", key: "highlights", label: "Blocos de destaque", view: "/" },
       { id: "experts", file: "site", key: "experts", label: "Especialistas", view: "/#especialistas" },
-      { id: "offer", file: "site", key: "offer", label: "Inscrição (vagas limitadas)", view: "/#inscricao" },
+      {
+        id: "audience",
+        file: "site",
+        key: "audience",
+        label: "Para quem é",
+        view: "/#para-quem",
+        note: "Use **asteriscos duplos** para deixar o perfil em negrito, ex.: **Residente**, (sem espaço depois dos asteriscos de abertura).",
+      },
+      {
+        id: "offer",
+        file: "site",
+        key: "offer",
+        label: "Próximas turmas e local",
+        view: "/#turmas",
+        note: "As turmas (cidade, data, horário e local) vêm de “Agenda de turmas”, no grupo Geral.",
+      },
+      {
+        id: "enrollForm",
+        file: "site",
+        key: "enrollForm",
+        label: "Formulário de inscrição",
+        view: "/#inscricao",
+        note: "As cidades do formulário vêm de “Agenda de turmas”. Cada envio é gravado na planilha do Google com data e hora.",
+      },
       { id: "onlineCourse", file: "site", key: "onlineCourse", label: "Curso online (chamada)", view: "/#curso-online" },
       { id: "faq", file: "site", key: "faq", label: "Perguntas frequentes", view: "/#faq" },
       { id: "contact", file: "site", key: "contact", label: "Página de contato", view: "/contato" },
@@ -218,11 +255,36 @@ export const LABELS: Record<string, string> = {
   supportText: "Texto do suporte",
   members: "Membros",
   linkText: "Texto do link final",
+  badge: "Selo (use | para separar as partes)",
+  dayItems: "Itens de “Neste dia, você vê”",
+  listTitle: "Título da lista",
+  classesLabel: "Texto acima das turmas em destaque",
+  note: "Linha abaixo dos botões",
+  imageCaption: "Frase logo abaixo da foto",
+  time: "Horário",
+  venue: "Local",
+  cover: "Capa do vídeo (opcional)",
+  charts: "Prints dos gráficos",
+  comments: "Prints dos comentários",
+  galleryTitle: "Título das fotos das turmas",
+  caption: "Legenda (cidade, mês e ano)",
+  cardButtonText: "Botão de cada turma",
+  travelTitle: "Título (quem vem de outra cidade)",
+  travelText: "Texto (quem vem de outra cidade)",
+  nameLabel: "Campo: nome",
+  phoneLabel: "Campo: WhatsApp",
+  classLabel: "Campo: cidade da turma",
+  careerLabel: "Campo: momento da carreira",
+  careerOptions: "Opções de momento da carreira",
+  buttonText: "Texto do botão de envio",
+  privacyNote: "Texto abaixo do botão",
+  successText: "Mensagem depois do envio",
+  whatsappButtonText: "Botão do WhatsApp (depois do envio)",
 };
 
 /** Ajuda curta abaixo de alguns campos. */
 export const HELP: Record<string, string> = {
-  link: "“whatsapp” abre o WhatsApp com a mensagem abaixo. Também aceita âncora (#programa), página (/contato) ou link completo (https://…).",
+  link: "“whatsapp” abre o WhatsApp com a mensagem abaixo. Também aceita âncora (#inscricao = formulário de inscrição, #turmas, #programa), página (/contato) ou link completo (https://…).",
   href: "Ex.: /#programa, /contato, https://… ou “whatsapp”.",
   message: "Usada quando o link é “whatsapp”. Em branco = mensagem padrão.",
   phoneE164: "Ex.: 5522992691149. É o número que recebe as mensagens de todos os botões.",
@@ -230,10 +292,19 @@ export const HELP: Record<string, string> = {
   checkoutUrl: "Todos os botões de compra da página levam para este link.",
   video: "Cole o link do vídeo no YouTube (vale Shorts e vídeo não listado). Em branco = sem vídeo.",
   videoFormat: "Em pé = gravado no celular (9:16). Deitado = formato tradicional (16:9).",
+  time: "Ex.: 8h às 17h (aparece como “24 de janeiro, das 8h às 17h”).",
+  cover: "Imagem que aparece antes do play. Em branco = capa com as cores da marca e o nome da pessoa.",
+  caption: "Ex.: Rio de Janeiro · dezembro de 2026. Em branco = foto sem legenda.",
+  successText: "{nome} vira o primeiro nome da pessoa.",
+  whatsappMessage: "Mensagem que já vai escrita no WhatsApp. {cidade} e {nome} são trocados pelo que a pessoa preencheu.",
+  badge: "Ex.: Inscrições abertas | Presencial em Bom Jesus do Itabapoana e no Rio de Janeiro",
 };
 
 /** Campos de imagem (mostram miniatura + botão de enviar). */
-export const IMAGE_KEYS = new Set(["image", "avatar", "photo", "poster"]);
+export const IMAGE_KEYS = new Set(["image", "avatar", "photo", "poster", "cover"]);
+
+/** Imagens que podem ficar vazias (mostram o botão "Remover imagem"). */
+export const OPTIONAL_IMAGE_KEYS = new Set(["cover"]);
 
 /** Campos internos que não aparecem no painel. */
 export const HIDDEN_KEYS = new Set(["w", "h", "url"]);
@@ -257,6 +328,11 @@ export const LONG_KEYS = new Set([
   "defaultWhatsappMessage",
   "whatsappMessage",
   "quote",
+  "note",
+  "imageCaption",
+  "travelText",
+  "privacyNote",
+  "successText",
 ]);
 
 export const SELECT_OPTIONS: Record<string, Record<string, string>> = {

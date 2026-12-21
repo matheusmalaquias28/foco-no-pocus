@@ -24,11 +24,17 @@ export function VideoPlayer({
   id,
   title,
   vertical,
+  cover = "",
+  label = "",
   className = "",
 }: {
   id: string;
   title: string;
   vertical: boolean;
+  /** Capa enviada no painel. Sem ela, mostra uma capa com as cores da marca (a miniatura do YouTube nunca aparece). */
+  cover?: string;
+  /** Nome que aparece na capa padrão. */
+  label?: string;
   className?: string;
 }) {
   const uid = useId();
@@ -39,9 +45,6 @@ export function VideoPlayer({
   const [time, setTime] = useState({ current: 0, duration: 0 });
   const [muted, setMuted] = useState(false);
   const [full, setFull] = useState(false);
-  const [lowResThumb, setLowResThumb] = useState(false);
-
-  const thumb = `https://i.ytimg.com/vi/${id}/${lowResThumb ? "hqdefault" : "maxresdefault"}.jpg`;
 
   // cria o player na primeira vez que a pessoa aperta play
   const start = useCallback(async () => {
@@ -194,18 +197,19 @@ export function VideoPlayer({
           <div ref={mountRef} className="size-full [&>iframe]:size-full" />
         </div>
 
-        {/* capa até o vídeo começar */}
-        {(phase === "idle" || phase === "loading" || phase === "error") && (
-          <Image
-            src={thumb}
-            alt=""
-            fill
-            unoptimized
-            sizes={vertical ? "400px" : "(min-width: 1024px) 800px, 100vw"}
-            className="object-cover"
-            onError={() => setLowResThumb(true)}
-          />
-        )}
+        {/* capa até o vídeo começar (própria, nunca a do YouTube) */}
+        {(phase === "idle" || phase === "loading" || phase === "error") &&
+          (cover ? (
+            <Image
+              src={cover}
+              alt=""
+              fill
+              sizes={vertical ? "400px" : "(min-width: 1024px) 800px, 100vw"}
+              className="object-cover"
+            />
+          ) : (
+            <BrandCover label={label} vertical={vertical} />
+          ))}
 
         {/* camada de clique (o iframe nunca recebe clique, assim a interface do YouTube não aparece) */}
         <button
@@ -294,6 +298,30 @@ export function VideoPlayer({
           </div>
         </div>
       </div>
+    </div>
+  );
+}
+
+/** Capa padrão: fundo da marca, logo e nome de quem fala. */
+function BrandCover({ label, vertical }: { label: string; vertical: boolean }) {
+  return (
+    <div className="bg-glow absolute inset-0 flex flex-col items-center justify-between overflow-hidden px-5 py-8 text-center text-white">
+      <span className="pointer-events-none absolute -right-16 -top-16 size-56 rounded-full bg-brand/30 blur-3xl" />
+      <Image
+        src="/img/logo-light.png"
+        alt=""
+        width={676}
+        height={821}
+        className={`relative w-auto opacity-90 ${vertical ? "h-14" : "h-12 sm:h-16"}`}
+      />
+      <span className="relative">
+        {label && (
+          <span className={`block font-display font-semibold leading-tight ${vertical ? "text-xl" : "text-lg sm:text-2xl"}`}>
+            {label}
+          </span>
+        )}
+        <span className="mt-1 block text-xs uppercase tracking-widest text-white/60">Depoimento em vídeo</span>
+      </span>
     </div>
   );
 }

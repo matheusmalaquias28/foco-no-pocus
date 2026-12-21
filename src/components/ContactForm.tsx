@@ -1,24 +1,11 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { whatsapp } from "@/content";
+import { enrollForm, formatClassDate, whatsapp } from "@/content";
+import { useUpcomingClasses } from "./Agenda";
 import { WhatsAppIcon } from "./ui";
 
-const perfis = [
-  "Médico emergencista",
-  "Médico intensivista",
-  "Médico generalista",
-  "Residente",
-  "Estudante de Medicina",
-  "Outra especialidade",
-];
-
-const interesses = [
-  "Pacote completo (2 dias)",
-  "Apenas o 1º dia (POCUS Multissistêmico)",
-  "Apenas o 2º dia (acesso vascular)",
-  "Ainda estou decidindo",
-];
+const perfis = [...enrollForm.careerOptions, "Outro"];
 
 const field =
   "mt-2 w-full rounded-xl border border-black/10 bg-white px-4 py-3.5 text-ink outline-none transition placeholder:text-ink/35 focus:border-brand focus:ring-4 focus:ring-brand/15";
@@ -29,6 +16,13 @@ const field =
  */
 export function ContactForm() {
   const [sent, setSent] = useState(false);
+  const interesses = [
+    ...useUpcomingClasses()
+      .filter((c) => c.status !== "esgotado")
+      .map((c) => `Turma de ${c.city} (${formatClassDate(c.dateISO)})`),
+    "Formação on-line",
+    "Ainda estou decidindo",
+  ];
 
   function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();

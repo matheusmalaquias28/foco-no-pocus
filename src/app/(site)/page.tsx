@@ -13,6 +13,8 @@ import { Highlights } from "@/components/sections/Highlights";
 import { Experts } from "@/components/sections/Experts";
 import { Offer } from "@/components/sections/Offer";
 import { Faq } from "@/components/sections/Faq";
+import { Proof } from "@/components/sections/Proof";
+import { EnrollForm } from "@/components/sections/EnrollForm";
 
 const faqText = (f: (typeof faq.items)[number]) => [f.intro, ...(f.list ?? []), f.outro].filter(Boolean).join(" ");
 
@@ -44,7 +46,7 @@ const jsonLd = [
       startDate: c.dateISO,
       location: {
         "@type": "Place",
-        name: c.city,
+        name: c.venue || c.city,
         address: { "@type": "PostalAddress", addressLocality: c.city, addressRegion: "RJ", addressCountry: "BR" },
       },
     })),
@@ -70,15 +72,22 @@ export default function Home() {
       <Hero />
       <VideoSection />
       <Pains />
-      <Audience />
+      {/* bloco 3: o dia (subiu; antes ficava abaixo do "Para quem é") */}
       <Program />
       <Comparison />
       <WhyUs />
+      {/* bloco 5: prova (vídeos, pesquisa de satisfação e fotos das turmas) */}
       <Testimonials />
+      <Proof />
       <Results />
       <Highlights />
       <Experts />
+      {/* bloco 9: para quem é, perto da decisão */}
+      <Audience />
+      {/* bloco 10: próximas turmas e local */}
       <Offer />
+      {/* bloco 11: formulário de inscrição (todos os "Quero me inscrever" levam até aqui) */}
+      <EnrollForm />
       <OnlineCourse />
       <Faq />
     </>

@@ -22,10 +22,8 @@ export function LiteYouTube({
   className?: string;
 }) {
   const [playing, setPlaying] = useState(false);
-  const [lowRes, setLowRes] = useState(false);
-  // capa em HD (em vídeo em pé o YouTube coloca faixas laterais, que o corte central esconde);
-  // se o vídeo não tiver capa HD, cai para a hqdefault, que sempre existe
-  const thumb = id ? `https://i.ytimg.com/vi/${id}/${lowRes ? "hqdefault" : "maxresdefault"}.jpg` : poster;
+  // sempre a capa enviada no painel (a miniatura do YouTube não aparece)
+  const thumb = poster;
 
   return (
     <div className={`relative overflow-hidden bg-navy-deep ring-1 ring-white/10 ${vertical ? "aspect-[9/16]" : "aspect-video"} ${className}`}>
@@ -51,8 +49,6 @@ export function LiteYouTube({
             fill
             sizes={vertical ? "(min-width: 1024px) 300px, 80vw" : "(min-width: 1024px) 896px, 100vw"}
             className={`object-cover transition duration-700 group-hover:scale-[1.03] ${id ? "" : "scale-110 blur-[2px]"}`}
-            unoptimized={!!id}
-            onError={() => setLowRes(true)}
           />
           <span className="absolute inset-0 bg-gradient-to-t from-navy-deep/80 via-navy-deep/30 to-navy-deep/10" />
           <span className="absolute inset-0 grid place-items-center">

@@ -15,7 +15,9 @@ export function Comparison() {
               {comparison.common.map((item, i) => (
                 <li key={i} className="flex gap-3 text-[15px] text-ink/70">
                   <XIcon className="mt-0.5 size-5 text-brand" />
-                  {item}
+                  <span>
+                    <Rich text={item} strong="bold" />
+                  </span>
                 </li>
               ))}
             </ul>
@@ -36,7 +38,9 @@ export function Comparison() {
               {comparison.ours.map((item, i) => (
                 <li key={i} className="flex gap-3 text-[15px] text-white/90">
                   <CheckIcon className="mt-0.5 size-5 text-success" />
-                  {item}
+                  <span>
+                    <Rich text={item} strong="bold" />
+                  </span>
                 </li>
               ))}
             </ul>

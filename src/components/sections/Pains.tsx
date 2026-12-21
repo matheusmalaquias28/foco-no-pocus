@@ -26,7 +26,9 @@ export function Pains() {
               className="rounded-2xl bg-surface p-6 transition duration-300 hover:-translate-y-1 hover:shadow-[0_20px_40px_-20px_rgb(0_0_0/0.25)]"
             >
               <CheckIcon className="size-7 text-success" />
-              <p className="mt-6 font-display text-xl leading-snug text-ink/90">{p}</p>
+              <p className="mt-6 font-display text-xl leading-snug text-ink/90">
+                <Rich text={p} />
+              </p>
             </Reveal>
           ))}
         </ul>

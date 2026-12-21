@@ -5,6 +5,7 @@ import {
   HELP,
   HIDDEN_KEYS,
   IMAGE_KEYS,
+  OPTIONAL_IMAGE_KEYS,
   LONG_KEYS,
   SELECT_OPTIONS,
   labelFor,
@@ -168,7 +169,14 @@ function Primitive({
   const str = String(value ?? "");
 
   if (IMAGE_KEYS.has(k)) {
-    return <ImageField value={str} ctx={ctx} onChange={(src, w, h) => (onImage ? onImage(src, w, h) : onChange(src))} />;
+    return (
+      <ImageField
+        value={str}
+        ctx={ctx}
+        optional={OPTIONAL_IMAGE_KEYS.has(k)}
+        onChange={(src, w, h) => (onImage ? onImage(src, w, h) : onChange(src))}
+      />
+    );
   }
 
   if (k === "dateISO") {
@@ -217,7 +225,7 @@ function blankFrom(sample: Json): Json {
     const out: Obj = {};
     for (const [k, v] of Object.entries(sample)) {
       const keep =
-        IMAGE_KEYS.has(k) || HIDDEN_KEYS.has(k) || k === "icon" || k === "kind" || k === "variant" || k === "status" || k === "link";
+        (IMAGE_KEYS.has(k) && !OPTIONAL_IMAGE_KEYS.has(k)) || HIDDEN_KEYS.has(k) || k === "icon" || k === "kind" || k === "variant" || k === "status" || k === "link";
       if (k === "dateISO") out[k] = new Date().toISOString().slice(0, 10);
       else out[k] = keep ? v : blankFrom(v);
     }
@@ -377,10 +385,13 @@ async function processImage(file: File) {
 function ImageField({
   value,
   ctx,
+  optional = false,
   onChange,
 }: {
   value: string;
   ctx: FieldCtx;
+  /** Pode ficar sem imagem (mostra o botão "Remover"). */
+  optional?: boolean;
   onChange: (src: string, w: number, h: number) => void;
 }) {
   const input = useRef<HTMLInputElement>(null);
@@ -434,8 +445,17 @@ function ImageField({
           onClick={() => input.current?.click()}
           className="mt-2 block rounded-lg bg-ink px-3 py-1.5 text-sm text-white transition hover:bg-neutral-800 disabled:opacity-60"
         >
-          {busy ? "Processando…" : "Trocar imagem"}
+          {busy ? "Processando…" : value ? "Trocar imagem" : "Enviar imagem"}
         </button>
+        {optional && value && !busy && (
+          <button
+            type="button"
+            onClick={() => onChange("", 0, 0)}
+            className="mt-1 block text-xs text-muted underline underline-offset-2 hover:text-brand"
+          >
+            Remover imagem
+          </button>
+        )}
         {error && <span className="mt-1 block text-xs text-brand">{error}</span>}
       </span>
       <input

@@ -6,7 +6,7 @@
 import raw from "./data/site.json";
 
 export type ClassStatus = "abertas" | "esgotado" | "agendado";
-export type CourseClass = { city: string; dateISO: string; status: ClassStatus };
+export type CourseClass = { city: string; dateISO: string; time: string; venue: string; status: ClassStatus };
 
 /** Botão editável: `link` pode ser "whatsapp" (usa `message`), uma âncora (#programa), página (/contato) ou URL. */
 export type ButtonContent = { text: string; link: string; message?: string };
@@ -18,7 +18,8 @@ export type HighlightVariant = "dark" | "red" | "navy";
 export type LinkItemKind = "agenda" | "form" | "link";
 export type LinkItemIcon = "calendar" | "monitor" | "globe" | "list" | "whatsapp";
 export type VideoFormat = "vertical" | "horizontal";
-export type VideoTestimonial = { video: string; quote: string; name: string; role: string };
+/** `cover` é a capa própria do vídeo (opcional); sem ela aparece uma capa com as cores da marca, nunca a do YouTube. */
+export type VideoTestimonial = { video: string; cover: string; quote: string; name: string; role: string };
 
 type VideoTestimonials<T> = Omit<T, "videoFormat" | "items"> & { videoFormat: VideoFormat; items: VideoTestimonial[] };
 
@@ -58,7 +59,9 @@ export const {
   results,
   highlights,
   experts,
+  proof,
   offer,
+  enrollForm,
   onlineCourse,
   faq,
   contact,
@@ -117,6 +120,11 @@ export function youtubeId(input: string) {
 /** Depoimento só aparece no site se tiver vídeo, frase ou nome (os espaços vazios ficam reservados no painel). */
 export function filledTestimonials(items: VideoTestimonial[]) {
   return items.filter((t) => t.video.trim() || t.quote.trim() || t.name.trim());
+}
+
+/** Troca {nome}, {cidade}… pelos valores (textos do formulário editáveis no painel). */
+export function fillTemplate(text: string, values: Record<string, string>) {
+  return text.replace(/\{(\w+)\}/g, (m, k: string) => values[k] ?? m);
 }
 
 /** Endereço final de um botão editável. */

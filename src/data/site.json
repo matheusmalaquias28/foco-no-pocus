@@ -13,40 +13,40 @@
   },
   "classes": [
     {
-      "city": "Bom Jesus",
+      "city": "Bom Jesus do Itabapoana",
       "dateISO": "2027-01-24",
+      "time": "8h às 17h",
+      "venue": "Hospital São Vicente de Paulo",
       "status": "abertas"
     },
     {
       "city": "Rio de Janeiro",
       "dateISO": "2027-01-30",
+      "time": "8h30 às 17h",
+      "venue": "Auditório do Barra Life – Barra da Tijuca",
       "status": "abertas"
     }
   ],
   "nav": [
     {
-      "href": "/#sobre",
-      "label": "Sobre"
-    },
-    {
-      "href": "/#para-quem",
-      "label": "Para quem é?"
-    },
-    {
       "href": "/#programa",
       "label": "Programa"
     },
     {
-      "href": "/#beneficios",
-      "label": "Benefícios"
+      "href": "/#depoimentos",
+      "label": "Depoimentos"
     },
     {
       "href": "/#especialistas",
       "label": "Especialistas"
     },
     {
-      "href": "/#depoimentos",
-      "label": "Depoimentos"
+      "href": "/#para-quem",
+      "label": "Para quem é?"
+    },
+    {
+      "href": "/#turmas",
+      "label": "Turmas"
     },
     {
       "href": "/#faq",
@@ -54,23 +54,33 @@
     }
   ],
   "hero": {
+    "badge": "Inscrições abertas | Presencial em Bom Jesus do Itabapoana e no Rio de Janeiro",
     "title": "Domine o **Ultrassom à Beira do Leito** e transforme sua prática clínica.",
-    "subtitle": "Um dia de imersão presencial: pulmão, coração, veia cava, trauma, trombose venosa, os principais protocolos e punção guiada, com quem usa o ultrassom à beira do leito todos os dias.",
+    "subtitle": "Um dia de imersão presencial, em Bom Jesus do Itabapoana ou no Rio de Janeiro: pulmão, coração, veia cava, trauma, trombose venosa e punção guiada, com quem usa o ultrassom à beira do leito todos os dias.",
+    "listTitle": "Neste dia, você vê:",
+    "dayItems": [
+      "O que o pulmão e a veia cava mostram quando a dúvida no plantão é dar volume ou segurar o soro.",
+      "O que procurar no coração e no abdome do paciente instável, enquanto a equipe espera a sua conduta.",
+      "Como escolher o ponto de punção e acompanhar a agulha na tela no acesso venoso difícil."
+    ],
+    "classesLabel": "Próximas turmas",
     "primaryButton": {
-      "text": "Faça parte da próxima turma",
-      "link": "whatsapp",
-      "message": "Olá! Quero fazer parte da próxima turma do Foco no POCUS."
+      "text": "QUERO ME INSCREVER",
+      "link": "#inscricao",
+      "message": ""
     },
     "secondaryButton": {
-      "text": "Ver programa do curso",
+      "text": "VER O CRONOGRAMA DO DIA",
       "link": "#programa",
       "message": ""
     },
+    "note": "Preencha seus dados e receba no WhatsApp o valor da sua cidade e as condições de pagamento. O cadastro não gera cobrança.",
     "image": "/img/equipe-hero.webp",
-    "imageAlt": "Equipe de instrutores do Foco no POCUS"
+    "imageAlt": "Equipe de instrutores do Foco no POCUS",
+    "imageCaption": "Mais de **30 turmas presenciais** e mais de **400 alunos** treinados."
   },
   "video": {
-    "title": "Veja por que este curso é\n**essencial para você!**",
+    "title": "Um dia de imersão **por dentro**",
     "youtubeId": "",
     "poster": "/img/turma.jpg"
   },
@@ -85,8 +95,8 @@
     "closing": "Você olha, interpreta e decide. Com o ultrassom na mão, o raciocínio termina em conduta.",
     "button": {
       "text": "Faça parte da próxima turma",
-      "link": "whatsapp",
-      "message": "Olá! Quero fazer parte da próxima turma do Foco no POCUS."
+      "link": "#inscricao",
+      "message": ""
     }
   },
   "audience": {
@@ -100,11 +110,11 @@
         "h": 800
       },
       {
-        "title": "**Emergencista e plantonista**, ",
+        "title": "**Emergencista e plantonista**,",
         "subtitle": "que quer aplicar o ultrassom nos protocolos de emergência, como trauma, choque e parada cardiorrespiratória, em que a avaliação à beira do leito ajuda a salvar vidas, e fazer procedimentos com mais segurança",
-        "image": "/img/uploads/medico-realizando-ultrassom-em-fundo-ver-mxv7oq1c.png",
-        "w": 1254,
-        "h": 1254
+        "image": "/img/publico-emergencista-ultrassom.webp",
+        "w": 1237,
+        "h": 1235
       },
       {
         "title": "**Estudante de Medicina a partir do 9º período**,",
@@ -114,7 +124,7 @@
         "h": 800
       },
       {
-        "title": "**Residente**, ",
+        "title": "**Residente**,",
         "subtitle": "que quer treinar com um instrutor ao lado antes do próximo rodízio",
         "image": "/img/publico-intensivista.webp",
         "w": 537,
@@ -127,42 +137,20 @@
         "w": 564,
         "h": 800
       }
-    ],
-    "gallery": [
-      {
-        "image": "/img/galeria-1.jpg",
-        "alt": "Aluna praticando ultrassom em modelo durante o curso"
-      },
-      {
-        "image": "/img/galeria-2.jpg",
-        "alt": "Turma do curso de POCUS multissistêmico reunida"
-      },
-      {
-        "image": "/img/galeria-3.jpg",
-        "alt": "Treino de punção guiada por ultrassom"
-      },
-      {
-        "image": "/img/galeria-4.jpg",
-        "alt": "Instrutor orientando aluno na prática de ultrassom"
-      },
-      {
-        "image": "/img/galeria-5.jpg",
-        "alt": "Aparelho de ultrassom em estação prática"
-      }
     ]
   },
   "program": {
-    "title": "Um dia em que cada teoria vira prática em seguida",
+    "title": "Um dia em que **cada teoria vira prática** em seguida",
     "subtitle": "Nessa imersão, você assiste à explicação de um tema e logo depois pega o transdutor para procurar o que acabou de ver.",
     "days": [
       {
         "day": "01",
-        "schedule": "8h às 17h",
+        "schedule": "8h30 às 17h",
         "image": "/img/programa-dia-01.jpg",
         "imageAlt": "Instrutor explicando imagem de ultrassom e alunos na aula prática",
         "topics": [
           {
-            "title": "Antes do curso, você recebe on-line:Introdução e conceitos básicos do ultrassom",
+            "title": "Antes do curso, você recebe on-line: introdução e conceitos básicos do ultrassom",
             "text": "Entenda os princípios fundamentais da ultrassonografia, configurações do aparelho e técnicas de aquisição de imagem. Você chega no dia já com essa base."
           },
           {
@@ -175,7 +163,7 @@
           },
           {
             "title": "Avaliação da veia cava e protocolo VExUS",
-            "text": "Saiba como estimar volemia e congestão venosa usando a veia cava inferior de forma prática e o protocolo VExUS "
+            "text": "Saiba como estimar volemia e congestão venosa usando a veia cava inferior e o protocolo VExUS de forma prática."
           },
           {
             "title": "Avaliação de TVP e TEP",
@@ -192,8 +180,8 @@
         ],
         "button": {
           "text": "QUERO ME INSCREVER",
-          "link": "whatsapp",
-          "message": "Olá! Quero garantir minha vaga no curso de POCUS"
+          "link": "#inscricao",
+          "message": ""
         }
       }
     ]
@@ -207,25 +195,25 @@
       "Depois do curso, as dúvidas ficam sem resposta"
     ],
     "oursBadge": "Foco no POCUS",
-    "oursTitle": "Curso ** POCUS Multissistêmico**",
+    "oursTitle": "Curso **POCUS Multissistêmico**",
     "ours": [
-      "Conteúdo objetivo e FOCO na prática. No dia cada teoria vira prática em seguida",
+      "Conteúdo objetivo e FOCO na prática: no dia, cada teoria vira prática em seguida",
       "Casos reais, trazidos da rotina de quem ensina",
       "Número limitado de alunos por instrutor",
       "Cada imagem é relacionada à conduta que ela muda"
     ],
     "button": {
-      "text": "QUERO ME INSCREVER ",
-      "link": "whatsapp",
-      "message": "Olá! Quero saber mais sobre a turma de POCUS no Rio."
+      "text": "QUERO ME INSCREVER",
+      "link": "#inscricao",
+      "message": ""
     }
   },
   "whyUs": {
-    "title": "**Mais de 30 turmas** já passaram por este dia de imersão\n",
+    "title": "**Mais de 30 turmas** já passaram por este dia de imersão",
     "reasons": [
       {
         "icon": "material",
-        "text": "**Aula on-line ** antes do curso"
+        "text": "**Aula on-line** antes do curso"
       },
       {
         "icon": "presencial",
@@ -248,8 +236,8 @@
     "imageAlt": "Turma do curso de POCUS multissistêmico reunida com os instrutores",
     "button": {
       "text": "Feche seu curso agora!",
-      "link": "whatsapp",
-      "message": "Olá! Quero fechar minha inscrição no curso Foco no POCUS."
+      "link": "#inscricao",
+      "message": ""
     }
   },
   "testimonials": {
@@ -259,45 +247,100 @@
     "items": [
       {
         "video": "https://youtube.com/shorts/QfIRlZPo6Ts?si=qv-SipBR7aETqmUU",
+        "cover": "/img/depoimentos/breno-garcia.webp",
         "quote": "Super valeu a pena o investimento, valeu a viagem.",
         "name": "Breno Garcia",
         "role": "Médico plantonista · Aluno do curso presencial Foco no POCUS"
       },
       {
         "video": "https://youtube.com/shorts/h-2v6Li0z7s?si=fvbizlTQFjdyJEfE",
+        "cover": "/img/depoimentos/matheus-sanjuan.webp",
         "quote": "Os professores são maravilhosos, têm uma didática muito boa e uma paciência incrível com a gente.",
         "name": "Matheus Sanjuan",
         "role": "Médico plantonista · Aluno do curso presencial Foco no POCUS"
       },
       {
         "video": "https://youtube.com/shorts/sPBOKZNLlA8",
+        "cover": "/img/depoimentos/igor-rangel.webp",
         "quote": "Não é apenas teoria, a aplicação prática do curso faz total diferença!",
         "name": "Igor Rangel",
         "role": "Médico Intensivista · Aluno do curso presencial Foco no POCUS"
       },
       {
         "video": "https://youtu.be/xqDhdMaOdHU?si=SzHz_1SXys4ASSRq",
-        "quote": "\"Eles juntarem o conteúdo do ultrassom com casos clínicos acabou facilitando bastante o aprendizado.\"",
+        "cover": "/img/depoimentos/luiza-maia.webp",
+        "quote": "Eles juntarem o conteúdo do ultrassom com casos clínicos acabou facilitando bastante o aprendizado.",
         "name": "Luiza Maia",
         "role": "Médica plantonista"
       },
       {
         "video": "https://youtu.be/RUzreFfWdCE?si=ctdCSkrxHyCb5Zay",
-        "quote": "\"Na parte prática, ele vai praticamente pegando na sua mão, explicando passo a passo e tirando todas as dúvidas que rolam ali no dia a dia.\"",
+        "cover": "/img/depoimentos/ana-luiza-de-araujo.webp",
+        "quote": "Na parte prática, ele vai praticamente pegando na sua mão, explicando passo a passo e tirando todas as dúvidas que rolam ali no dia a dia.",
         "name": "Ana Luiza de Araújo",
-        "role": "Médica residente "
+        "role": "Médica residente"
       },
       {
         "video": "",
+        "cover": "",
         "quote": "",
         "name": "",
         "role": ""
       },
       {
         "video": "",
+        "cover": "",
         "quote": "",
         "name": "",
         "role": ""
+      }
+    ]
+  },
+  "proof": {
+    "title": "O que os alunos responderam na **pesquisa de satisfação**",
+    "subtitle": "Respostas da pesquisa que os alunos preenchem depois do curso.",
+    "charts": [
+      {
+        "image": "",
+        "alt": "Gráfico da pesquisa de satisfação",
+        "w": 0,
+        "h": 0
+      }
+    ],
+    "comments": [
+      {
+        "image": "",
+        "alt": "Comentário de aluno na pesquisa de satisfação",
+        "w": 0,
+        "h": 0
+      }
+    ],
+    "galleryTitle": "Turmas **anteriores**",
+    "gallery": [
+      {
+        "image": "/img/galeria-1.jpg",
+        "alt": "Aluna praticando ultrassom em modelo durante o curso",
+        "caption": ""
+      },
+      {
+        "image": "/img/galeria-2.jpg",
+        "alt": "Turma do curso de POCUS multissistêmico reunida",
+        "caption": ""
+      },
+      {
+        "image": "/img/galeria-3.jpg",
+        "alt": "Treino de punção guiada por ultrassom",
+        "caption": ""
+      },
+      {
+        "image": "/img/galeria-4.jpg",
+        "alt": "Instrutor orientando aluno na prática de ultrassom",
+        "caption": ""
+      },
+      {
+        "image": "/img/galeria-5.jpg",
+        "alt": "Aparelho de ultrassom em estação prática",
+        "caption": ""
       }
     ]
   },
@@ -308,21 +351,23 @@
     "items": [
       {
         "video": "https://youtu.be/qCJsEv6OJBU",
-        "quote": "\"Só com o ultrassom à beira-leito, a gente já conseguiu definir qual era a melhor conduta para poder salvar a vida daquela paciente.\"",
+        "cover": "/img/depoimentos/humberto-reis.webp",
+        "quote": "Só com o ultrassom à beira-leito, a gente já conseguiu definir qual era a melhor conduta para poder salvar a vida daquela paciente.",
         "name": "Dr. Humberto Reis",
         "role": "Médico intensivista titulado pela AMIB"
       },
       {
         "video": "https://youtube.com/shorts/oq_hen0vKkc",
-        "quote": "\"Depois de fazer o curso de POCUS, a minha avaliação clínica mudou.\"",
+        "cover": "/img/depoimentos/gisele-figueiredo.webp",
+        "quote": "Depois de fazer o curso de POCUS, a minha avaliação clínica mudou.",
         "name": "Dra. Gisele Figueiredo",
         "role": "Médica recém-formada com atuação em UTI"
       }
     ],
     "button": {
       "text": "QUERO ME INSCREVER",
-      "link": "whatsapp",
-      "message": "Olá! Quero participar da próxima turma do Foco no POCUS."
+      "link": "#inscricao",
+      "message": ""
     }
   },
   "highlights": [
@@ -409,24 +454,40 @@
   },
   "offer": {
     "title": "**Próximas turmas**",
-    "items": [
-      "Conteúdo objetivo e FOCO na prática",
-      "E-book exclusivo",
-      "Mentoria POCUS por 6 meses",
-      "Aulas dinâmicas e intuitivas"
-    ],
-    "agendaLabel": "Agenda de turmas",
+    "cardButtonText": "Quero me inscrever",
+    "travelTitle": "Vem de outra cidade?",
+    "travelText": "Ao se inscrever, receba sugestões de hospedagem perto do curso.",
     "button": {
-      "text": "Não perca mais tempo!",
-      "link": "whatsapp",
-      "message": "Olá! Quero garantir minha vaga na próxima turma do Foco no POCUS."
+      "text": "QUERO ME INSCREVER",
+      "link": "#inscricao",
+      "message": ""
     },
     "helpText": "Ainda tem dúvidas?\nFale com a nossa equipe pelo WhatsApp.",
     "helpButton": {
       "text": "Fale conosco",
       "link": "whatsapp",
-      "message": "Tenho dúvidas sobre o curso de POCUS e gostaria e mais informações"
+      "message": "Olá! Tenho dúvidas sobre o curso de POCUS e gostaria de mais informações."
     }
+  },
+  "enrollForm": {
+    "title": "Comece por aqui sua **inscrição**",
+    "text": "Preencha seus dados e receba no WhatsApp o valor da sua cidade, as condições de pagamento e mais informações do curso. O cadastro não gera cobrança e não garante sua vaga.",
+    "nameLabel": "Nome completo",
+    "phoneLabel": "WhatsApp com DDD",
+    "classLabel": "Cidade da turma",
+    "careerLabel": "Momento da carreira",
+    "careerOptions": [
+      "Estudante de Medicina",
+      "Residente",
+      "Médico plantonista",
+      "Médico intensivista",
+      "Médico de consultório"
+    ],
+    "buttonText": "ENVIAR MINHA INSCRIÇÃO",
+    "privacyNote": "Seus dados são usados só para o contato da equipe Foco no POCUS sobre o curso.",
+    "successText": "Pronto, {nome}. Seus dados chegaram para a equipe. Para receber o valor agora, abra o WhatsApp e envie a mensagem que já está pronta.",
+    "whatsappButtonText": "ABRIR O WHATSAPP",
+    "whatsappMessage": "Olá, quero me inscrever no curso presencial de POCUS em {cidade}. Meu nome é {nome}."
   },
   "onlineCourse": {
     "title": "Uma metodologia que já transformou a forma como médicos aprendem POCUS. **Agora, também online.**",
@@ -455,7 +516,7 @@
       },
       {
         "q": "Quem pode fazer?",
-        "intro": "O curso é exclusivo para médicos, de qualquer especialidade, ou estudantes de medicina",
+        "intro": "O curso é exclusivo para médicos, de qualquer especialidade, ou estudantes de medicina.",
         "list": [],
         "outro": ""
       },
@@ -463,8 +524,7 @@
         "q": "Como são divididos os módulos do curso?",
         "intro": "",
         "list": [
-          "Aulas teóricas alternadas com estações práticas de POCUS Multissistêmico, com foco nos principais protocolos e aplicações clínicas.",
-          ""
+          "Aulas teóricas alternadas com estações práticas de POCUS Multissistêmico, com foco nos principais protocolos e aplicações clínicas."
         ],
         "outro": ""
       },
@@ -484,7 +544,7 @@
         "outro": ""
       },
       {
-        "q": "Há limite de vagas? ",
+        "q": "Há limite de vagas?",
         "intro": "Sim. Limitamos o número de alunos por instrutor para garantir um atendimento individualizado e manter a alta qualidade do ensino prático.",
         "list": [],
         "outro": ""
@@ -493,9 +553,10 @@
         "q": "O que está incluso na inscrição?",
         "intro": "",
         "list": [
-          "Participação nas aulas teóricas e práticas conforme a modalidade escolhida",
+          "Aula on-line introdutória antes do curso",
+          "Participação nas aulas teóricas e práticas do dia presencial",
           "Material para anotações durante o curso",
-          "Ebook exclusivo com todo o conteúdo teórico do curso, elaborado pela nossa equipe",
+          "E-book exclusivo com todo o conteúdo teórico do curso, elaborado pela nossa equipe",
           "Certificado de conclusão",
           "Acesso à Mentoria de 3 meses com o grupo da sua turma"
         ],
@@ -525,13 +586,7 @@
         "outro": ""
       },
       {
-        "q": "Como funciona a mentoria?",
-        "intro": "Durante 3 meses depois do curso, você participa de um grupo com os instrutores para tirar dúvidas, discutir casos e enviar as suas imagens.",
-        "list": [],
-        "outro": ""
-      },
-      {
-        "q": "*Como confirmo a minha vaga?",
+        "q": "Como confirmo a minha vaga?",
         "intro": "Preencha o formulário e continue a conversa no WhatsApp. Nossa equipe irá te passar mais informações como o valor e as condições, e a vaga é confirmada com o pagamento.",
         "list": [],
         "outro": ""

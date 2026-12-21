@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { buttonHref, hero } from "@/content";
-import { FeaturedClassText } from "../Agenda";
-import { ButtonLink, Rich } from "../ui";
+import { FeaturedClassText, HeroClasses } from "../Agenda";
+import { ButtonLink, CheckIcon, Rich } from "../ui";
 
 export function Hero() {
   return (
@@ -9,18 +9,25 @@ export function Hero() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <div className="relative mx-auto max-w-5xl text-center">
           <p
-            className="animate-rise mx-auto inline-flex items-center gap-2 rounded-full border border-black/10 bg-white/80 px-4 py-1.5 text-xs text-ink/70 backdrop-blur sm:text-sm"
+            className="animate-rise mx-auto inline-flex max-w-full items-center gap-2 rounded-2xl border sm:rounded-full border-black/10 bg-white/80 px-4 py-1.5 text-xs text-ink/70 backdrop-blur sm:text-sm"
             style={{ animationDelay: "100ms" }}
           >
             <span className="relative flex size-2">
               <span className="absolute inline-flex size-full animate-ping rounded-full bg-brand opacity-60 motion-reduce:hidden" />
               <span className="relative inline-flex size-2 rounded-full bg-brand" />
             </span>
-            <span>
-              <b className="font-semibold text-ink">
+            <b className="font-semibold uppercase tracking-wide text-ink">
+              {hero.badge ? (
+                hero.badge.split("|").map((part, i) => (
+                  <span key={i} className={i ? "block sm:inline" : ""}>
+                    {i > 0 && <span className="mx-2 hidden text-brand sm:inline">|</span>}
+                    {part.trim()}
+                  </span>
+                ))
+              ) : (
                 <FeaturedClassText />
-              </b>
-            </span>
+              )}
+            </b>
           </p>
 
           <h1
@@ -55,8 +62,31 @@ export function Hero() {
             <Rich text={hero.subtitle} strong="bold" />
           </p>
 
+          {!!hero.dayItems.length && (
+            <div
+              className="animate-rise mx-auto mt-8 max-w-2xl rounded-2xl bg-white/80 p-5 text-left ring-1 ring-black/5 backdrop-blur sm:p-6"
+              style={{ animationDelay: "370ms" }}
+            >
+              {hero.listTitle && <p className="font-display text-lg font-semibold text-ink">{hero.listTitle}</p>}
+              <ul className="mt-3 space-y-3">
+                {hero.dayItems.map((item, i) => (
+                  <li key={i} className="flex gap-3 text-[15px] leading-snug text-ink/80">
+                    <CheckIcon className="mt-0.5 size-5 text-success" />
+                    <span>
+                      <Rich text={item} strong="bold" />
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          <div className="animate-rise mt-8" style={{ animationDelay: "400ms" }}>
+            <HeroClasses label={hero.classesLabel} />
+          </div>
+
           <div
-            className="animate-rise mt-9 flex flex-col justify-center gap-3 sm:flex-row sm:gap-4"
+            className="animate-rise mt-8 flex flex-col justify-center gap-3 sm:flex-row sm:gap-4"
             style={{ animationDelay: "420ms" }}
           >
             <ButtonLink href={buttonHref(hero.primaryButton)} className="sm:px-14">
@@ -66,6 +96,14 @@ export function Hero() {
               {hero.secondaryButton.text}
             </ButtonLink>
           </div>
+          {hero.note && (
+            <p
+              className="animate-rise mx-auto mt-4 max-w-md text-sm leading-relaxed text-muted"
+              style={{ animationDelay: "460ms" }}
+            >
+              <Rich text={hero.note} strong="bold" />
+            </p>
+          )}
         </div>
 
         <div

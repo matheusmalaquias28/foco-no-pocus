@@ -6,13 +6,13 @@ import { ButtonLink, CheckIcon, Hl, Rich, SectionTitle } from "../ui";
 export function Program() {
   return (
     <section id="programa">
-      <div className="bg-glow -mt-28 pb-20 pt-40 text-white sm:-mt-32 sm:pb-24 sm:pt-48">
+      <div className="bg-glow py-20 text-white sm:py-24">
         <Reveal className="mx-auto max-w-7xl px-5 text-center sm:px-8">
           <SectionTitle>
             <Rich text={program.title} />
           </SectionTitle>
           <p className="mx-auto mt-4 max-w-xl text-white/70">
-            {program.subtitle}
+            <Rich text={program.subtitle} />
           </p>
         </Reveal>
       </div>
@@ -39,8 +39,12 @@ export function Program() {
                     <li key={i} className="flex gap-3">
                       <CheckIcon className="mt-0.5 size-5 text-success" />
                       <div>
-                        <h4 className="font-semibold text-ink">{t.title}</h4>
-                        <p className="mt-1 text-[15px] leading-relaxed text-muted">{t.text}</p>
+                        <h4 className="font-semibold text-ink">
+                          <Rich text={t.title} strong={(x) => <>{x}</>} />
+                        </h4>
+                        <p className="mt-1 text-[15px] leading-relaxed text-muted">
+                          <Rich text={t.text} strong="bold" />
+                        </p>
                       </div>
                     </li>
                   ))}

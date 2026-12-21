@@ -6,10 +6,10 @@ import {
   classStatusLabel,
   formatClassDate,
   shortClassDate,
-  whatsapp,
   type ClassStatus,
   type CourseClass,
 } from "@/content";
+import { classKey, selectClass } from "./enroll/store";
 import { ButtonLink } from "./ui";
 
 const noop = () => () => {};
@@ -56,51 +56,86 @@ const pill: Record<ClassStatus, string> = {
   agendado: "bg-navy/10 text-navy",
 };
 
-/** Agenda completa em cartões (bloco "Vagas limitadas"). */
-export function AgendaCards() {
+/** Turmas em destaque no topo: "Rio de Janeiro · 30 de janeiro". */
+export function HeroClasses({ label }: { label: string }) {
+  const list = useUpcomingClasses().filter((c) => c.status !== "esgotado");
+  if (!list.length) return null;
+  return (
+    <div className="flex flex-col items-center gap-2">
+      {label && <p className="text-xs font-semibold uppercase tracking-widest text-muted">{label}</p>}
+      <ul className="flex flex-wrap justify-center gap-2">
+        {list.map((c) => (
+          <li key={c.dateISO + c.city}>
+            <a
+              href="#inscricao"
+              onClick={() => selectClass(classKey(c))}
+              className="inline-flex items-center gap-2 rounded-full bg-brand/[0.08] px-4 py-2 text-sm text-ink ring-1 ring-brand/25 transition hover:bg-brand/15"
+            >
+              <svg viewBox="0 0 24 24" className="size-4 text-brand" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="16" rx="2" />
+                <path d="M16 3v4M8 3v4M3 10h18" />
+              </svg>
+              <b className="font-semibold">{c.city}</b>
+              <span className="text-ink/70">{formatClassDate(c.dateISO)}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+/**
+ * Cartões das próximas turmas (bloco "Próximas turmas"): cidade, data, horário e local.
+ * O botão leva ao formulário de inscrição já com a cidade marcada.
+ */
+export function ClassCards({ buttonText }: { buttonText: string }) {
   const list = useUpcomingClasses();
   if (!list.length) {
     return (
-      <p className="rounded-2xl bg-surface px-5 py-6 font-display text-2xl font-bold text-brand">
+      <p className="rounded-2xl bg-surface px-5 py-6 text-center font-display text-2xl font-bold text-brand">
         Novas turmas em breve
       </p>
     );
   }
   return (
-    <ul className="space-y-3 text-left">
+    <ul className={`grid gap-4 text-left ${list.length > 1 ? "sm:grid-cols-2" : ""}`}>
       {list.map((c) => {
         const soldOut = c.status === "esgotado";
         return (
           <li
             key={c.dateISO + c.city}
-            className={`flex items-center gap-4 rounded-2xl px-4 py-4 sm:px-5 ${
+            className={`flex flex-col rounded-2xl p-5 sm:p-6 ${
               c.status === "abertas" ? "bg-brand/[0.06] ring-1 ring-brand/30" : "bg-surface"
-            }`}
+            } ${soldOut ? "opacity-60" : ""}`}
           >
-            <div className={`w-16 shrink-0 text-center ${soldOut ? "opacity-50" : ""}`}>
-              <p className="font-display text-3xl font-bold leading-none text-brand">{c.dateISO.slice(8, 10)}</p>
-              <p className="mt-1 text-xs uppercase tracking-wider text-muted">
-                {formatClassDate(c.dateISO).split(" de ")[1].slice(0, 3)}
-              </p>
-            </div>
-            <div className="min-w-0 flex-1">
-              <p
-                className={`font-display text-lg font-semibold leading-tight ${soldOut ? "text-ink/50 line-through" : ""}`}
-              >
-                {c.city}
-              </p>
-              <span className={`mt-1 inline-block rounded-full px-2.5 py-0.5 text-xs font-medium ${pill[c.status]}`}>
+            {c.status !== "abertas" && (
+              <span className={`mb-3 self-start rounded-full px-2.5 py-0.5 text-xs font-medium ${pill[c.status]}`}>
                 {classStatusLabel[c.status]}
               </span>
-            </div>
+            )}
+            <p className={`font-display text-2xl font-semibold leading-tight ${soldOut ? "line-through" : ""}`}>
+              {c.city}
+            </p>
+            <p className="mt-2 text-[15px] text-ink/80">
+              {formatClassDate(c.dateISO)}
+              {c.time && <>, das {c.time}</>}
+            </p>
+            {c.venue && (
+              <p className="mt-1 text-[15px] text-ink/80">
+                <b className="font-semibold text-ink">Local:</b> {c.venue}
+              </p>
+            )}
             {!soldOut && (
-              <ButtonLink
-                href={whatsapp(enrollMessage(c))}
-                variant={c.status === "abertas" ? "brand" : "ink"}
-                className="shrink-0 !px-4 !py-2.5 !text-sm"
-              >
-                {c.status === "abertas" ? "Inscrever" : "Me avise"}
-              </ButtonLink>
+              <div className="mt-auto pt-5">
+                <ButtonLink
+                  href="#inscricao"
+                  onClick={() => selectClass(classKey(c))}
+                  className="w-full !px-5 !py-3 !text-base"
+                >
+                  {buttonText}
+                </ButtonLink>
+              </div>
             )}
           </li>
         );

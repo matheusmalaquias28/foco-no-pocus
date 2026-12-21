@@ -39,7 +39,9 @@ function ReasonCard({ icon, text, delay }: { icon: keyof typeof icons; text: str
           {icons[icon]}
         </svg>
       </span>
-      <p className="font-display text-lg leading-snug sm:text-xl">{text}</p>
+      <p className="font-display text-lg leading-snug sm:text-xl">
+        <Rich text={text} />
+      </p>
     </Reveal>
   );
 }

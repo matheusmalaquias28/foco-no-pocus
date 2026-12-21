@@ -15,8 +15,9 @@ function UserBadge() {
 }
 
 export function Audience() {
+  const odd = audience.items.length % 2 === 1;
   return (
-    <section id="para-quem" className="pt-4 lg:pt-8">
+    <section id="para-quem" className="py-20 lg:py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <Reveal>
           <SectionTitle className="text-center">
@@ -30,41 +31,28 @@ export function Audience() {
               as="li"
               key={i}
               delay={i * 90}
-              className="group relative isolate h-72 overflow-hidden rounded-2xl bg-surface p-6 transition duration-300 hover:-translate-y-1 hover:shadow-[0_24px_48px_-24px_rgb(0_0_0/0.3)] sm:h-64 lg:h-80 lg:p-8"
+              className={`group relative isolate flex min-h-64 flex-col overflow-hidden rounded-2xl bg-surface p-6 transition duration-300 hover:-translate-y-1 hover:shadow-[0_24px_48px_-24px_rgb(0_0_0/0.3)] lg:min-h-72 lg:p-8 ${
+                odd && i === audience.items.length - 1 ? "sm:col-span-2" : ""
+              }`}
             >
               <UserBadge />
-              <p className="relative z-10 mt-4 max-w-[9rem] font-display text-lg leading-tight text-ink/80 sm:mt-3 sm:text-base lg:mt-5 lg:max-w-[12rem] lg:text-2xl">
-                {a.title}
-                <br />
-                <span className="font-semibold text-ink">{a.subtitle}</span>
+              <p className="relative z-10 mt-4 max-w-[62%] text-[15px] leading-snug text-ink/75 lg:mt-5 lg:text-base">
+                <span className="block font-display text-xl leading-tight text-ink lg:text-2xl">
+                  <Rich text={a.title} strong={(t) => <b className="font-semibold">{t}</b>} />
+                </span>
+                <span className="mt-2 block">
+                  <Rich text={a.subtitle} strong="bold" />
+                </span>
               </p>
               <Image
                 src={a.image}
                 alt=""
                 width={a.w}
                 height={a.h}
-                sizes="(min-width: 1024px) 320px, (min-width: 640px) 40vw, 60vw"
-                className="absolute -bottom-1 right-4 -z-10 h-[92%] w-auto object-contain object-bottom transition duration-500 group-hover:scale-105 sm:right-0 sm:h-[82%] lg:right-10 lg:h-[94%]"
+                sizes="(min-width: 1024px) 240px, 40vw"
+                className="absolute -bottom-1 right-0 -z-10 h-[78%] max-w-[44%] object-contain object-bottom transition duration-500 group-hover:scale-105 sm:h-[72%] lg:right-6 lg:h-[86%]"
               />
             </Reveal>
-          ))}
-        </ul>
-      </div>
-
-      {/* Faixa de fotos do curso, rolando continuamente */}
-      <div className="group relative z-10 mt-16 overflow-hidden lg:mt-24" aria-label="Fotos das turmas anteriores">
-        <ul className="flex w-max animate-marquee gap-3 group-hover:[animation-play-state:paused]">
-          {[...audience.gallery, ...audience.gallery].map((g, i) => (
-            <li key={i} aria-hidden={i >= audience.gallery.length} className="shrink-0">
-              <Image
-                src={g.image}
-                alt={i >= audience.gallery.length ? "" : g.alt}
-                width={441}
-                height={313}
-                sizes="320px"
-                className="h-44 w-auto rounded-xl object-cover sm:h-56"
-              />
-            </li>
           ))}
         </ul>
       </div>
